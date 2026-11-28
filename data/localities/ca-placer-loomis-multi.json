@@ -1,0 +1,525 @@
+{
+  "record_id": "ca-placer-loomis-multi",
+  "schema_version": "1.4.0",
+  "state": "CA",
+  "utility": {
+    "value": "Pacific Gas and Electric Company (PG&E)",
+    "confidence": 0.6,
+    "source_ids": [
+      "S6",
+      "S12"
+    ],
+    "notes": "The Town's Residential Building Permit Submittal Requirements (updated 10/2024) list \"Electric, Natural Gas: PG&E at (530)889-3270\" among the agencies whose fees may apply. This is a contact list and does not say that PG&E serves every address in Loomis, so check the utility named on your electric bill."
+  },
+  "generation_supplier": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The Town's building and solar permit pages do not name a generation supplier or community choice aggregator."
+  },
+  "city": {
+    "value": "Loomis",
+    "confidence": 0.95,
+    "source_ids": [
+      "S1",
+      "S4"
+    ],
+    "notes": null
+  },
+  "county": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The Town's permit pages do not state which county Loomis is in."
+  },
+  "permit_authority": {
+    "value": "Town of Loomis Building Division",
+    "confidence": 0.9,
+    "source_ids": [
+      "S4",
+      "S1",
+      "S2",
+      "S8"
+    ],
+    "notes": "The Building Division has separate residential permit pages for roof mount solar and ground mount solar. Project submittals go to bldgpermit@loomis.ca.gov. Project submittals received after January 1, 2026 must be under the 2025 Building Code. If a project cannot be reviewed at Town Hall, the Town says it is evaluated by Bureau Veritas in Sacramento. The Town's building and solar permit pages do not explain how to check whether an address is inside Town limits, so ask the Building Division if you are unsure."
+  },
+  "permit_url": {
+    "value": "https://loomis.ca.gov/roofsolarpermit/",
+    "confidence": 0.9,
+    "source_ids": [
+      "S1",
+      "S2",
+      "S10"
+    ],
+    "notes": "This is the Town's Roof Solar Permit (Symbium) page for residential roof mount solar and solar batteries for roof solar systems. Ground mount systems use the Town's Ground Solar Permit page at https://loomis.ca.gov/groundsolarpermit/, and those projects are submitted digitally by email to bldgpermit@loomis.ca.gov. An undated Town FAQ says to submit building permits in person at Town Hall, 3665 Taylor Rd., while the current solar pages say to apply through Symbium for roof mount systems and by email for ground mount systems. Confirm the submittal method with the Building Division if you plan to submit in person."
+  },
+  "interconnection_url": {
+    "value": "https://www.cpuc.ca.gov/rule21",
+    "confidence": 0.6,
+    "source_ids": [
+      "S12",
+      "S13"
+    ],
+    "notes": "This is the California Public Utilities Commission (CPUC) page on Electric Rule 21, the tariff that describes the interconnection, operating and metering requirements for generation facilities to be connected to an investor-owned utility's distribution and transmission systems. PG&E is one of the large investor-owned utilities under CPUC jurisdiction, and each investor-owned utility administers Rule 21 in its service territory and keeps its own version of the rule. For utility-specific interconnection questions, the CPUC says to contact the utility using the contact information on the utility's interconnection website. If your electric utility is PG&E, the CPUC says customers applying for interconnection since April 15, 2023 have taken service on the net billing tariff (NBT), which the utilities call the Solar Billing Plan. NBT customer-generators must take service on a specific time-of-use rate, and the rate currently approved for PG&E is E-ELEC. Residential PG&E customers who apply to interconnect NBT facilities before the end of 2027 receive slightly higher-than-normal bill credits for exported energy for nine years. Customers who are required to add solar (for example, by the building code for new construction) do not receive this adder. The Town's solar pages do not describe PG&E's interconnection steps or its permission to operate, which are separate from the Town permit and the Town's final inspection."
+  },
+  "battery_programs": {
+    "value": [
+      {
+        "name": "California SGIP - current category and budget check required",
+        "administrator": "Applicable SGIP Program Administrator",
+        "description": "The 2026 SGIP Handbook set December 30, 2025 as the deadline to submit new applications to the ratepayer-funded SGIP budgets and as the date all ratepayer-funded SGIP waitlists close. For the AB 209 funded budget, the deadline to submit new applications and waitlist applications is June 30, 2028. The 2026 SGIP rate table publishes $3.10/W for solar and $1.10/Wh for storage in applicable Residential Solar and Storage Equity categories. The 2026 SGIP Handbook sets eligibility requirements for each budget category. The SGIP Program Metrics page shows funding availability and step status for each budget category and Program Administrator, and it is updated nightly. Check that page for the current status of a category.",
+        "value_usd_per_kwh": null,
+        "value_usd_flat": null,
+        "value_usd_per_watt": 3.1,
+        "eligibility": "The 2026 SGIP Handbook sets eligibility requirements for each budget category. They include the Host Customer's utility, low-income housing and household income pathways for the Equity Budget, and equipment rules such as safety certification by a nationally recognized testing laboratory (NRTL).",
+        "url": "https://www.selfgenca.com/home/program_metrics/",
+        "effective_from": null,
+        "expires_on": null,
+        "status": "unknown"
+      }
+    ],
+    "confidence": 0.9,
+    "source_ids": [
+      "SGIP_HANDBOOK_2026",
+      "SGIP_METRICS_2026"
+    ],
+    "notes": "The 2026 SGIP Handbook says the SGIP is subject to change in whole or in part at any time without prior notice. This page does not say whether a household qualifies or whether funds are available in its category."
+  },
+  "required_documents": {
+    "value": [
+      {
+        "name": "Building Permit Application with a scope of work (ground mount)",
+        "required_when": "Ground mount systems. The scope of work must identify that the system is ground mount, the number of panels or modules, the system size in AC kW, any batteries, and any electrical panel upgrade or derate.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Solar contract signed by the property owner",
+        "required_when": "Ground mount systems. The Photovoltaic Requirements sheet also asks for a signed contract between the contractor and the owner.",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "name": "Complete set of plans (ground mount)",
+        "required_when": "Ground mount systems.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Declaration of Installation of Smoke/Carbon Monoxide Alarms (ground mount)",
+        "required_when": "Ground mount systems.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Load calculation (if the panel is derated or changed out, or the main breaker is reduced)",
+        "required_when": "The Ground Solar Permit page asks for a Load Calculations Form only if there is an electrical panel derate. The Photovoltaic Requirements sheet asks for a load calculation if the service panel is changed out or the main circuit breaker is reduced.",
+        "source_ids": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "name": "Cover sheet with the kW rating and number of modules",
+        "required_when": "Listed on the Town's Photovoltaic Requirements sheet (dated January 1, 2023).",
+        "source_ids": [
+          "S3",
+          "S11"
+        ]
+      },
+      {
+        "name": "Plot plan",
+        "required_when": "Listed on the Town's Photovoltaic Requirements sheet (dated January 1, 2023).",
+        "source_ids": [
+          "S3",
+          "S11"
+        ]
+      },
+      {
+        "name": "Roof plan showing fire pathways",
+        "required_when": "Listed on the Town's Photovoltaic Requirements sheet (dated January 1, 2023). The sheet cites the 2022 CRC section 324 for fire pathways.",
+        "source_ids": [
+          "S3",
+          "S11"
+        ]
+      },
+      {
+        "name": "Framing cross-sections of the existing rafters",
+        "required_when": "Listed on the Town's Photovoltaic Requirements sheet (dated January 1, 2023).",
+        "source_ids": [
+          "S3",
+          "S11"
+        ]
+      },
+      {
+        "name": "Structural calculations for tile roofs or roof-tile integrated panels, stamped and wet signed",
+        "required_when": "Tile roofs or systems with panels integrated into roof tiles. The calculations must be stamped and wet signed by a California licensed design professional.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "Single line electrical drawing",
+        "required_when": "Listed on the Town's Photovoltaic Requirements sheet (dated January 1, 2023).",
+        "source_ids": [
+          "S3",
+          "S11"
+        ]
+      },
+      {
+        "name": "Electrical calculation pages",
+        "required_when": "Listed on the Town's Photovoltaic Requirements sheet (dated January 1, 2023).",
+        "source_ids": [
+          "S3",
+          "S11"
+        ]
+      },
+      {
+        "name": "Signage complying with CEC 690",
+        "required_when": "Listed on the Town's Photovoltaic Requirements sheet (dated January 1, 2023).",
+        "source_ids": [
+          "S3",
+          "S11"
+        ]
+      },
+      {
+        "name": "Specification sheets with manufacturer information and UL listing",
+        "required_when": "Listed on the Town's Photovoltaic Requirements sheet (dated January 1, 2023).",
+        "source_ids": [
+          "S3",
+          "S11"
+        ]
+      },
+      {
+        "name": "Separate Electrical Permit application (if a new or modified electrical panel)",
+        "required_when": "Roof mount projects that add a new electrical panel or modify an existing one. Email it to bldgpermit@loomis.ca.gov.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Signed letter of authorization (if the applicant is not the contractor or property owner)",
+        "required_when": "Agents applying as owner-builder for the property owner use the Town's Letter of Authorization form. Agents applying for a contractor need the contractor's own letter of authorization on its letterhead.",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S11"
+    ],
+    "notes": "For a roof mount system, the Town's page says Symbium supplies all project documentation to the Town after its review. The Photovoltaic Requirements sheet (dated January 1, 2023) asks for three (3) sets of plans with two (2) sets of equipment specifications, while the Town's current solar pages say projects are submitted digitally. Additional documents not on the Town website may be requested after you submit. Incomplete applications are not accepted."
+  },
+  "inspection_steps": {
+    "value": [
+      "For a roof mount system, enter the property address in the Town's Symbium portal for instant review and pay Symbium's review fees.",
+      "Symbium notifies the Town of the review approval and supplies the project documentation.",
+      "The Town emails you how to pay the Town building permit fees.",
+      "After the fees are paid, the Town issues the permit by email.",
+      "Post the building permit and inspection card on site.",
+      "Schedule inspections at loomis.ca.gov/inspections.",
+      "If the project has an ESS or is 10.0 kW AC or higher, meet any Fire requirements shown on the permit before the final inspection.",
+      "Have the Town's final inspection."
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S1",
+      "S2",
+      "S7"
+    ],
+    "notes": "Ground mount projects are emailed to bldgpermit@loomis.ca.gov instead of going through Symbium. After a ground mount project is accepted, the Town emails how to submit any plan check deposit, and correction comments come by email in a Plan Correction Letter. Inspections are conducted on Monday, Wednesday and Thursday, and same-day inspections cannot be accommodated. The Town's solar permit pages do not describe the utility's permission to operate, which is separate from the Town permit and final inspection."
+  },
+  "timeline_days": {
+    "value": {
+      "min_days": 1,
+      "max_days": 3,
+      "notes": "The Town's Roof Solar Permit page says permit processing can take 1 to 3 business days, depending on staff availability."
+    },
+    "confidence": 0.85,
+    "source_ids": [
+      "S1",
+      "S8"
+    ],
+    "notes": "The Town's Ground Solar Permit page gives no review time for ground mount solar. For building permit applications that are not over-the-counter, the Town's Residential Building Applications page says a Planning Department preliminary review can take up to 7 business days, and initial reviews in the Building and Engineering Departments can take up to 12 business days."
+  },
+  "eligibility_constraints": {
+    "value": {
+      "property_types": [
+        "residential"
+      ],
+      "system_size_kw_ac_max": null,
+      "system_size_kw_dc_max": null,
+      "thermal_capacity_kw_max": null,
+      "program_or_pathway": "Roof mount through the Town's Symbium portal; ground mount by email",
+      "other_conditions": [
+        "The Town of Loomis has partnered with Symbium on an automated review platform that the Town says complies with SB 379, and contractors and homeowners seeking permits under SB 379 can apply for instantaneous plan review approval through it.",
+        "ESS-only systems require a C-46 and C-10 license.",
+        "All contractors working in the Town need an active Town of Loomis business license, and permits cannot be processed if the contractor has none or if the contractor's license is not in good standing with CSLB.",
+        "Since 4/8/2025, the Town has used separate permit applications for contractors and for owner-builders.",
+        "Anyone who is not the legal owner and applies for an Owner-Builder permit must submit a Letter of Authorization signed by the property owner.",
+        "The Photovoltaic Requirements sheet says residential roof mount systems over 10 kW AC or with energy storage systems, and ground mount systems, are routed to the local fire district.",
+        "Structural calculations stamped and wet signed by a California licensed design professional are required for tile roofs or for panels integrated into roof tiles.",
+        "Project submittals received after January 1, 2026 must be under the 2025 Building Code, while the Photovoltaic Requirements sheet (dated January 1, 2023) cites the 2022 CRC section 324 for fire pathways. Confirm the current code references with the Building Division."
+      ]
+    },
+    "confidence": 0.85,
+    "source_ids": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S9",
+      "S11"
+    ],
+    "notes": null
+  },
+  "permit_fees": {
+    "value": [
+      {
+        "name": "Solar PV, single-family residential, roof mounted, 15kW or less",
+        "amount_usd": 420,
+        "unit": "base fee",
+        "notes": null
+      },
+      {
+        "name": "Solar PV, single-family residential, roof mounted, each additional kW above 15kW",
+        "amount_usd": 4,
+        "unit": "each additional kW",
+        "notes": null
+      },
+      {
+        "name": "Solar PV, single-family residential, ground mounted, 15kW or less",
+        "amount_usd": 2409,
+        "unit": "base fee",
+        "notes": null
+      },
+      {
+        "name": "Solar PV, single-family residential, ground mounted, each additional kW above 15kW",
+        "amount_usd": 5,
+        "unit": "each additional kW",
+        "notes": null
+      },
+      {
+        "name": "Battery / Energy Storage System (ESS), residential",
+        "amount_usd": 574,
+        "unit": "each",
+        "notes": null
+      },
+      {
+        "name": "Permit processing fee, in-house permit (listed under New Construction, Tenant Improvement, Remodel & Addition)",
+        "amount_usd": 30,
+        "unit": "each",
+        "notes": null
+      },
+      {
+        "name": "Permit processing fee, 3rd party permit (listed under New Construction, Tenant Improvement, Remodel & Addition)",
+        "amount_usd": 80,
+        "unit": "each",
+        "notes": null
+      }
+    ],
+    "confidence": 0.9,
+    "source_ids": [
+      "S17",
+      "S16",
+      "S5",
+      "S1",
+      "S2"
+    ],
+    "notes": "These fees are from the Town's Schedule of User Fees, effective July 1, 2026, posted on the Town's Fee Schedule page. The four solar amounts are listed under Solar / Photovoltaic, Single-Family Residential. The same schedule lists a Plan Check fee of 100% of the building permit fee, a General Plan Maintenance Fee of 10% of the permit fee, a Technology Fee of 5% of the permit fee, and a Minimum Permit Fee of $163. The schedule lists the permit processing fees, the Plan Check fee and the building permit valuation table under New Construction, Tenant Improvement, Remodel & Addition, and the solar amounts under Flat Fees. It does not say whether the processing fee, the Plan Check fee or the surcharges are added to the solar amounts, and rows such as the single-family solar heading and the residential ESS row carry an asterisk (*) that the schedule does not explain, so ask the Town for the total due. For a roof mount system, Symbium charges its own review fees, and the Town then emails you how to pay the Town building permit fees. For a ground mount system, the Town may ask for a plan check deposit, which is applied toward the total plan check fees. Contact Town Hall for the building permit fees due before you use the online payment method. Revisions to permits already issued are charged review fees based on time spent in review. The July 1, 2026 schedule lists Revision to Existing Applications at $148 per hour."
+  },
+  "rebates": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The Town's solar pages describe no local solar rebate."
+  },
+  "official_contacts": {
+    "value": [
+      {
+        "name": "Town of Loomis Building Department",
+        "role": "Town of Loomis Building Department (PV system questions)",
+        "phone": "(916) 824-1513",
+        "email": "Building@loomis.ca.gov",
+        "url": "https://loomis.ca.gov/departments/building/"
+      },
+      {
+        "name": "Town of Loomis Building Division, project submittals",
+        "role": "Town of Loomis Building Division (project submittals by email)",
+        "phone": null,
+        "email": "bldgpermit@loomis.ca.gov",
+        "url": "https://loomis.ca.gov/roofsolarpermit/"
+      },
+      {
+        "name": "Jordan Tibbits",
+        "role": "Permit Technician II, Town of Loomis Building Division (review status)",
+        "phone": "(916) 652-1840",
+        "email": "jtibbits@loomis.ca.gov",
+        "url": "https://loomis.ca.gov/departments/building/"
+      },
+      {
+        "name": "Symbium Support",
+        "role": "Symbium Support (help with the Town's Symbium portal)",
+        "phone": null,
+        "email": "support@symbium.com",
+        "url": "https://loomis.ca.gov/roofsolarpermit/"
+      }
+    ],
+    "confidence": 0.9,
+    "source_ids": [
+      "S3",
+      "S4",
+      "S1",
+      "S8"
+    ],
+    "notes": "Building Division staff hours are Monday to Thursday, 8:00AM to 5:00PM, and the office is closed to the public on Friday."
+  },
+  "last_verified": "2026-11-28",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Roof Solar Permit (Symbium)",
+      "url": "https://loomis.ca.gov/roofsolarpermit/",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S2",
+      "title": "Ground Solar Permit",
+      "url": "https://loomis.ca.gov/groundsolarpermit/",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S3",
+      "title": "Photovoltaic Requirements (Solar Requirements, January 1, 2023)",
+      "url": "https://storage.googleapis.com/proudcity/loomisca/uploads/2020/04/2023-Solar-Requirements.pdf",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S4",
+      "title": "Building Division",
+      "url": "https://loomis.ca.gov/departments/building/",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S5",
+      "title": "Building Fees",
+      "url": "https://loomis.ca.gov/building-fees/",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S6",
+      "title": "Residential Building Permit Submittal Requirements (updated 10/2024)",
+      "url": "https://storage.googleapis.com/proudcity/loomisca/2020/04/2024-2025-Residential-submittal-requirements-updated-20241030.pdf",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S7",
+      "title": "Building Inspections",
+      "url": "https://loomis.ca.gov/inspections/",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S8",
+      "title": "Residential Building Applications",
+      "url": "https://loomis.ca.gov/building-applications/",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S9",
+      "title": "Building Permit Applications",
+      "url": "https://loomis.ca.gov/permitapplications/",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S10",
+      "title": "When do I need to obtain a building permit?",
+      "url": "https://loomis.ca.gov/question/when-do-i-need-to-obtain-a-building-permit",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S11",
+      "title": "Documents and forms: Solar Requirements",
+      "url": "https://loomis.ca.gov/documents/solar-requirements/",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S12",
+      "title": "Electric Rule 21",
+      "url": "https://www.cpuc.ca.gov/rule21",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S13",
+      "title": "Net Energy Metering and Net Billing",
+      "url": "https://www.cpuc.ca.gov/nem",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S16",
+      "title": "Fee Schedule : Effective July 1, 2026",
+      "url": "https://loomis.ca.gov/fee-schedule-effective-july-1-2026/",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S17",
+      "title": "Schedule of User Fees, effective July 1, 2026",
+      "url": "https://storage.googleapis.com/proudcity/loomisca/2026/06/fee-schedule-final-134b1dbf.pdf",
+      "publisher": "Town of Loomis",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "SGIP_HANDBOOK_2026",
+      "title": "2026 Self-Generation Incentive Program Handbook",
+      "url": "https://www.selfgenca.com/documents/handbook/2026",
+      "publisher": "Self-Generation Incentive Program Program Administrators",
+      "type": "program_administrator",
+      "accessed_date": "2026-08-26"
+    },
+    {
+      "id": "SGIP_METRICS_2026",
+      "title": "SGIP Program Metrics and Incentive Step Tracker",
+      "url": "https://www.selfgenca.com/home/program_metrics/",
+      "publisher": "Self-Generation Incentive Program Program Administrators",
+      "type": "program_administrator",
+      "accessed_date": "2026-08-26"
+    }
+  ]
+}

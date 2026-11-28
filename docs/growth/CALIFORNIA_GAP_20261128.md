@@ -18,3 +18,19 @@ Goal: add audited guides for California cities on the CEC permitting-status list
 - Build diff against live 11c6091: added only the two guides and their Permit Path records; changed only the California index, the California data and timeline pages (two new rows), the guide directory, `/permits/`, Permit Path, search, the sitemap and the release file. 86-route manifest byte-identical; release-preservation output identical.
 - Statewide partner coverage tests now count 336 California cities (334 + 2).
 - Held after audit: Isleton (fee file is a 2020 "Proposed" schedule), Hidden Hills (only a 2015 solar fee bulletin). DO NOT BUILD reasons for every other city are in `01-Command-Center/research/california-gap-20261128/cities/<city>/EVIDENCE_GATE.md`.
+
+## Wave 2: Signal Hill, Needles, Rolling Hills Estates, Willows, Yucca Valley, Loomis
+| Guide | Record | Fields after audit |
+|---|---|---|
+| `/california/signal-hill/solar-permit-guide/` | `ca-los-angeles-signal-hill-sce` | 12 |
+| `/california/needles/solar-permit-guide/` | `ca-san-bernardino-needles-npua` | 12 |
+| `/california/rolling-hills-estates/solar-permit-guide/` | `ca-los-angeles-rolling-hills-estates-sce` | 13 |
+| `/california/willows/solar-permit-guide/` | `ca-glenn-willows-pge` | 12 |
+| `/california/yucca-valley/solar-permit-guide/` | `ca-san-bernardino-yucca-valley-multi` | 12 |
+| `/california/loomis/solar-permit-guide/` | `ca-placer-loomis-multi` | 12 |
+
+- Audit: Signal Hill 126/6/1, Needles 112/4/0, Rolling Hills Estates 108/6/1, Willows 73/2/1, Yucca Valley 106/5/1 (utility re-audited on the Town's Utilities page), Loomis 159/3/0 after re-audit of fees rebuilt from the Town's schedule effective July 1, 2026. Failed sentences removed, edits applied.
+- Needles: the City-run Needles Public Utility Authority; no CPUC Rule 21 statement is made for it. Signal Hill and Rolling Hills Estates state both sides of conflicting City pages (fees, inspection days, rebate amounts). Yucca Valley and Signal Hill say their fee sheets are undated.
+- Test exceptions: Rolling Hills Estates, Yucca Valley and Loomis offer SolarAPP+ or Symbium on their own pages.
+- Build diff against live 852260b: added only the six guides and their Permit Path records; changed only the same aggregate pages as wave 1. 86-route manifest byte-identical; release-preservation output identical.
+- Held after audit: Pacifica, Weed (no City page names the utility), Lathrop (fee only in a 2023 bulletin), Ukiah (undated fee sheet), Isleton, Hidden Hills.

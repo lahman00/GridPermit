@@ -1,0 +1,262 @@
+{
+  "record_id": "ca-placer-loomis-multi",
+  "file": "data/localities/ca-placer-loomis-multi.json",
+  "validated_at": "2026-11-28",
+  "status": "REVIEW",
+  "score": 100,
+  "errors": [],
+  "warnings": [
+    {
+      "field": "permit_url",
+      "category": "blocked_url_with_capture",
+      "message": "https://loomis.ca.gov/roofsolarpermit/ — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:20:37Z) is on record, no score penalty"
+    },
+    {
+      "field": "official_contacts[0].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://loomis.ca.gov/departments/building/ — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:20:33Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S2].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://loomis.ca.gov/groundsolarpermit/ — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:20:41Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S5].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://loomis.ca.gov/building-fees/ — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:20:58Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S7].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://loomis.ca.gov/inspections/ — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:21:01Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S8].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://loomis.ca.gov/building-applications/ — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:20:55Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S9].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://loomis.ca.gov/permitapplications/ — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:20:52Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S10].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://loomis.ca.gov/question/when-do-i-need-to-obtain-a-building-permit — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:21:12Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S11].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://loomis.ca.gov/documents/solar-requirements/ — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:20:46Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S16].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://loomis.ca.gov/fee-schedule-effective-july-1-2026/ — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T18:40:43Z) is on record, no score penalty"
+    }
+  ],
+  "recommendations": [
+    {
+      "field": "generation_supplier",
+      "message": "'generation_supplier' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    },
+    {
+      "field": "county",
+      "message": "'county' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    },
+    {
+      "field": "rebates",
+      "message": "'rebates' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    }
+  ],
+  "url_checks": [
+    {
+      "url": "https://loomis.ca.gov/roofsolarpermit/",
+      "checked_at": "2026-11-28T18:47:35.349Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:20:37Z",
+        "sha256": "4c933b067c5648bb97c947072913672902c535c5718a1be76e39af95469fdff2",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://www.cpuc.ca.gov/rule21",
+      "checked_at": "2026-11-28T18:47:35.880Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.selfgenca.com/home/program_metrics/",
+      "checked_at": "2026-11-28T18:47:37.726Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://loomis.ca.gov/departments/building/",
+      "checked_at": "2026-11-28T18:47:38.891Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:20:33Z",
+        "sha256": "629868bad30e5563c272fd1dd8d596dfbe23d348fbab335c792d3adc023051ac",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://loomis.ca.gov/groundsolarpermit/",
+      "checked_at": "2026-11-28T18:47:39.381Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:20:41Z",
+        "sha256": "b0a8f922289bf547775aa06e3f84d140c8b7c865d2e29f9d04b6eb02603714e4",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://storage.googleapis.com/proudcity/loomisca/uploads/2020/04/2023-Solar-Requirements.pdf",
+      "checked_at": "2026-11-28T18:47:39.864Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://loomis.ca.gov/building-fees/",
+      "checked_at": "2026-11-28T18:47:40.204Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:20:58Z",
+        "sha256": "4241a428ce1a58643b7283424a9a5df0425161d9e7d9f67d95086f774de0578c",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://storage.googleapis.com/proudcity/loomisca/2020/04/2024-2025-Residential-submittal-requirements-updated-20241030.pdf",
+      "checked_at": "2026-11-28T18:47:40.744Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://loomis.ca.gov/inspections/",
+      "checked_at": "2026-11-28T18:47:41.009Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:21:01Z",
+        "sha256": "0bca7d715ebb493efc6e0cbe62b0bbca9d9f30b3bdae3f504f68c52330998630",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://loomis.ca.gov/building-applications/",
+      "checked_at": "2026-11-28T18:47:41.572Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:20:55Z",
+        "sha256": "91739a0e5ae1e0724392735536cc699e6cb0936ea080b65382e8d9c64907922d",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://loomis.ca.gov/permitapplications/",
+      "checked_at": "2026-11-28T18:47:42.098Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:20:52Z",
+        "sha256": "2f1764c96ec14d2f62bd89082bad14677567beccb531b00bacefaff79f116771",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://loomis.ca.gov/question/when-do-i-need-to-obtain-a-building-permit",
+      "checked_at": "2026-11-28T18:47:42.625Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:21:12Z",
+        "sha256": "f38897fbecc56df3e85a4482ad90fbe2f786cc9abec7f8fec3076a1bface6140",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://loomis.ca.gov/documents/solar-requirements/",
+      "checked_at": "2026-11-28T18:47:43.189Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:20:46Z",
+        "sha256": "44feac39fa1dcfd6c6011a970ad0634096a81d2145de9d2e5ea433ed02548b56",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://www.cpuc.ca.gov/nem",
+      "checked_at": "2026-11-28T18:47:43.674Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://loomis.ca.gov/fee-schedule-effective-july-1-2026/",
+      "checked_at": "2026-11-28T18:47:44.499Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T18:40:43Z",
+        "sha256": "34c3299a2640a7cd4bbe461cc1aec817e46eb5680330fdbdf79629109c94a470",
+        "method": "curl"
+      }
+    },
+    {
+      "url": "https://storage.googleapis.com/proudcity/loomisca/2026/06/fee-schedule-final-134b1dbf.pdf",
+      "checked_at": "2026-11-28T18:47:45.105Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.selfgenca.com/documents/handbook/2026",
+      "checked_at": "2026-11-28T18:47:45.211Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    }
+  ]
+}

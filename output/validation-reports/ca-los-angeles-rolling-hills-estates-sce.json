@@ -1,0 +1,147 @@
+{
+  "record_id": "ca-los-angeles-rolling-hills-estates-sce",
+  "file": "data/localities/ca-los-angeles-rolling-hills-estates-sce.json",
+  "validated_at": "2026-11-28",
+  "status": "REVIEW",
+  "score": 95,
+  "errors": [],
+  "warnings": [
+    {
+      "field": "rebates",
+      "category": "unsupported_claim",
+      "message": "monetary field sourced only by weak-tier types [other_official, government]; recommend a cpuc/utility/program_administrator source"
+    },
+    {
+      "field": "permit_url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.rollinghillsestates.gov/departments/planning/building-safety-plan-checks — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:39:04Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S2].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.rollinghillsestates.gov/home/showpublisheddocument/22160/639220402674230000 — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T17:27:52Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S3].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.rollinghillsestates.gov/government/services-utilities/electricity — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:39:27Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S4].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.rollinghillsestates.gov/home/showpublisheddocument/21019/638156858073170000 — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T17:27:56Z) is on record, no score penalty"
+    }
+  ],
+  "recommendations": [
+    {
+      "field": "county",
+      "message": "'county' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    },
+    {
+      "field": "timeline_days",
+      "message": "'timeline_days' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    }
+  ],
+  "url_checks": [
+    {
+      "url": "https://www.rollinghillsestates.gov/departments/planning/building-safety-plan-checks",
+      "checked_at": "2026-11-28T18:45:50.545Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:39:04Z",
+        "sha256": "a63fd01020a1eb8b0e9306fe2e7af9b73886307775e34e09ef9f513e240db4a0",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.cpuc.ca.gov/rule21",
+      "checked_at": "2026-11-28T18:45:50.702Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.selfgenca.com/home/program_metrics/",
+      "checked_at": "2026-11-28T18:45:52.726Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://cleanpoweralliance.org/sun-storage-rebate/",
+      "checked_at": "2026-11-28T18:45:53.535Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.rollinghillsestates.gov/home/showpublisheddocument/22160/639220402674230000",
+      "checked_at": "2026-11-28T18:45:54.039Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T17:27:52Z",
+        "sha256": "e95ebf6644ab803cbccc8f58c9515d1ec8bbf7e68324760d55593c9ecb35fbe7",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.rollinghillsestates.gov/government/services-utilities/electricity",
+      "checked_at": "2026-11-28T18:45:54.110Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:39:27Z",
+        "sha256": "11e3d2317940dfbf82c70cf832230543b1020e43bce7c99dab190cf962002e8d",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.rollinghillsestates.gov/home/showpublisheddocument/21019/638156858073170000",
+      "checked_at": "2026-11-28T18:45:54.163Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T17:27:56Z",
+        "sha256": "30bff67333423f3344683ee095b36c5f77a642ab9c6617c9b4a3ece2c8c44bcc",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://cleanpoweralliance.org/solar/",
+      "checked_at": "2026-11-28T18:45:54.427Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.cpuc.ca.gov/nem",
+      "checked_at": "2026-11-28T18:45:54.734Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.selfgenca.com/documents/handbook/2026",
+      "checked_at": "2026-11-28T18:45:55.621Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    }
+  ]
+}
