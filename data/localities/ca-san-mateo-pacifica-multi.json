@@ -1,0 +1,317 @@
+{
+  "record_id": "ca-san-mateo-pacifica-multi",
+  "schema_version": "1.4.0",
+  "state": "CA",
+  "utility": {
+    "value": "Pacific Gas & Electric Company (PG&E), check your electric bill",
+    "confidence": 0.8,
+    "source_ids": [
+      "S10",
+      "S1"
+    ],
+    "notes": "The City's Residents Services page lists Pacific Gas & Electric Company, 800-PGE-5000, under Electricity/Gas. The City's Building Division page links to a \"Courtesy Notice-PG & E Lead Times\" and to \"PG&E Rebate and Energy Saving Programs\". The City's FAQ says the Utility Users Tax is added to the PG&E bill each month and is 6.5% of the charge for gas and electricity. The Services page does not say that PG&E serves every address in Pacifica, so check the utility named on your electric bill."
+  },
+  "generation_supplier": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City's For the Record page lists, among the City's climate actions, partnering with Peninsula Clean Energy and opting in all accounts (public and private) for their renewable energy portfolio. Check the generation supplier named on your electric bill."
+  },
+  "city": {
+    "value": "Pacifica",
+    "confidence": 0.95,
+    "source_ids": [
+      "S1"
+    ],
+    "notes": null
+  },
+  "county": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City's pages do not state which county Pacifica is in."
+  },
+  "permit_authority": {
+    "value": "City of Pacifica Building Division",
+    "confidence": 0.95,
+    "source_ids": [
+      "S1"
+    ],
+    "notes": "The Building Division handles plan review, permits and inspections in Pacifica. Its office is at 1800 Francisco Boulevard, and its mailing address is 170 Santa Maria Avenue. The office is closed on Fridays."
+  },
+  "permit_url": {
+    "value": "https://www.cityofpacifica.org/departments/community-development/building-division/solarapp",
+    "confidence": 0.95,
+    "source_ids": [
+      "S2",
+      "S1"
+    ],
+    "notes": "Licensed contractors can submit eligible solar permits through SolarAPP+ and the City of Pacifica Permit Center. Larger projects, projects not eligible for online applications, or installers who prefer other methods may apply using the standard process at the Permit Service Center. The City's Building Division page says most building permits can be applied for online through the City's online permit portal. Permit notifications are sent from donotreply@csgengr.com."
+  },
+  "interconnection_url": {
+    "value": "https://www.cpuc.ca.gov/rule21",
+    "confidence": 0.6,
+    "source_ids": [
+      "S5",
+      "S6",
+      "S7"
+    ],
+    "notes": "This is the California Public Utilities Commission page on Electric Rule 21, the tariff that sets interconnection, operating and metering requirements for generation facilities connecting to an investor-owned utility's system. If your electric utility is PG&E, it is one of the large investor-owned utilities under CPUC jurisdiction, and each of these utilities administers Rule 21 in its own service territory. For utility-specific interconnection questions, the CPUC says to contact the relevant utility through the contact information on that utility's interconnection website. If you are a PG&E customer, the CPUC says the Net Billing Tariff applies to customers who submit an interconnection application on or after April 15, 2023, and the utilities call it the \"Solar Billing Plan\". The CPUC lists E-ELEC as the approved Net Billing Tariff rate for PG&E. The City's pages do not describe the utility's interconnection or permission to operate process."
+  },
+  "battery_programs": {
+    "value": [
+      {
+        "name": "California SGIP - current category and budget check required",
+        "administrator": "Applicable SGIP Program Administrator",
+        "description": "The 2026 SGIP Handbook set December 30, 2025 as the deadline to submit new applications to the ratepayer-funded SGIP budgets and as the date all ratepayer-funded SGIP waitlists close. For the AB 209 funded budget, the deadline to submit new applications and waitlist applications is June 30, 2028. The 2026 SGIP rate table publishes $3.10/W for solar and $1.10/Wh for storage in applicable Residential Solar and Storage Equity categories. The 2026 SGIP Handbook sets eligibility requirements for each budget category. The SGIP Program Metrics page shows funding availability and step status for each budget category and Program Administrator, and it is updated nightly. Check that page for the current status of a category.",
+        "value_usd_per_kwh": null,
+        "value_usd_flat": null,
+        "value_usd_per_watt": 3.1,
+        "eligibility": "The 2026 SGIP Handbook sets eligibility requirements for each budget category. They include the Host Customer's utility, low-income housing and household income pathways for the Equity Budget, and equipment rules such as safety certification by a nationally recognized testing laboratory (NRTL).",
+        "url": "https://www.selfgenca.com/home/program_metrics/",
+        "effective_from": null,
+        "expires_on": null,
+        "status": "unknown"
+      }
+    ],
+    "confidence": 0.9,
+    "source_ids": [
+      "SGIP_HANDBOOK_2026",
+      "SGIP_METRICS_2026"
+    ],
+    "notes": "The 2026 SGIP Handbook says the SGIP is subject to change in whole or in part at any time without prior notice. This page does not say whether a household qualifies or whether funds are available in its category."
+  },
+  "required_documents": {
+    "value": [
+      {
+        "name": "Solar design submitted at SolarAPP+ (SolarAPP+ path)",
+        "required_when": "Eligible rooftop solar and storage on a single family or duplex home using SolarAPP+.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Copy of the contractor's license, uploaded to SolarAPP+ (SolarAPP+ path)",
+        "required_when": "After registering with SolarAPP+; once the license is verified, the contractor gets access to the application for the City of Pacifica.",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Online permit application with project valuation (online permit portal)",
+        "required_when": "Applying through the City's online permit portal; enter the project valuation (labor and materials), area of work, a short description and notes.",
+        "source_ids": [
+          "S3",
+          "S1"
+        ]
+      },
+      {
+        "name": "Full set of plans as one PDF file (online permit portal)",
+        "required_when": "When uploading plans through the City's online permit portal (the handout says uploads apply \"if applicable\"): PDF files only, with the full set of plans as one file.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "Tree Encroachment, Protection, and Preservation Plan (work within 50 feet of a protected or heritage tree)",
+        "required_when": "Construction within 50 feet of a protected or heritage tree; submit it with the permit application.",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S2",
+      "S3",
+      "S1"
+    ],
+    "notes": null
+  },
+  "inspection_steps": {
+    "value": [
+      "Check the SolarAPP+ Eligibility Checklist to see whether your system qualifies.",
+      "If it qualifies, your licensed contractor registers with SolarAPP+ and uploads a copy of the license for review.",
+      "After the license is verified, the contractor submits the solar design through SolarAPP+, which charges a processing fee for plan review.",
+      "When the project is approved, SolarAPP+ generates an Inspection Checklist, a SolarAPP+ ID and a job card.",
+      "If the project does not use SolarAPP+, it needs a standard Building Permit. Most building permits can be applied for online through the City's online permit portal, and plan check fees are due before plan review.",
+      "Schedule inspections by calling the Building Inspection Hotline at (650) 737-1000, no more than one week in advance."
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S2",
+      "S1",
+      "S3"
+    ],
+    "notes": "The City permit, the City inspection and the electric utility's permission to operate are separate approvals. The City's pages do not describe the utility's permission to operate process."
+  },
+  "timeline_days": {
+    "value": {
+      "min_days": 3,
+      "max_days": 3,
+      "notes": "The City's Online Permit Portal Submittals handout says solar review of a system of 34 kW or less takes 3 days."
+    },
+    "confidence": 0.8,
+    "source_ids": [
+      "S3",
+      "S1"
+    ],
+    "notes": "The handout does not say whether these are business or calendar days. For building permits in general, the Building Division page says the first review typically takes three to four weeks and resubmittal reviews take about two to three weeks each. A rooftop solar PV system and energy storage system on a single-family home or duplex may qualify for a real-time permit through SolarAPP+."
+  },
+  "eligibility_constraints": {
+    "value": {
+      "property_types": [
+        "single-family",
+        "duplex"
+      ],
+      "system_size_kw_ac_max": null,
+      "system_size_kw_dc_max": null,
+      "thermal_capacity_kw_max": null,
+      "program_or_pathway": "SolarAPP+ for eligible rooftop solar, or a standard building permit",
+      "other_conditions": [
+        "SolarAPP+ is an automated online permitting platform for licensed contractors, for standard residential rooftop solar and energy storage systems.",
+        "Installations with a valuation of $50,000 or above, or that require a panel upgrade, should apply through the City's standard permit process, not SolarAPP+.",
+        "All other solar and PV installations require a standard Building Permit.",
+        "The City's SolarAPP+ page also mentions streamlined permits through Permits Online for eligible single family or duplex projects.",
+        "As of January 1, 2026, the 2025 California codes are in effect in Pacifica, with local amendments codified in Pacifica Municipal Code Title 8.",
+        "Construction within 50 feet of a protected or heritage tree requires a Tree Encroachment, Protection, and Preservation Plan with the permit application."
+      ]
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "notes": "The City refers applicants to the SolarAPP+ Eligibility Checklist to see which systems are eligible. The single-family and duplex property types apply to SolarAPP+; all other solar and PV installations require a standard Building Permit."
+  },
+  "permit_fees": {
+    "value": [
+      {
+        "name": "Solar Photovoltaic System, residential",
+        "amount_usd": 263,
+        "unit": "flat fee, plus $15 per kW above 15 kW",
+        "notes": "Adopted 2025-2026 column of the Citywide Fee Schedule FY 2025-26, effective July 1, 2025. The schedule also says: State required SMIP and Building Standards Fee based on valuation will be applied."
+      }
+    ],
+    "confidence": 0.9,
+    "source_ids": [
+      "S4",
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "notes": "The Building Division page says review and permit issuance fees are charged based on the Citywide Fee Schedule, which it calls the current fee and charges schedule, adopted July 1, 2025. The FY 2025-26 schedule lists the solar photovoltaic fee pursuant to Government Code Section 66015. Plan check fees are due before plan review, and credit card payments are subject to a 3% fee. SolarAPP+ charges its own processing fee for plan review."
+  },
+  "rebates": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City's pages link to PG&E rebate and energy saving programs but do not describe a solar rebate."
+  },
+  "official_contacts": {
+    "value": [
+      {
+        "name": "City of Pacifica Building Division",
+        "role": "City of Pacifica Building Division (solar permit questions)",
+        "phone": "650-738-7341",
+        "email": "permittech@pacifica.gov",
+        "url": "https://www.cityofpacifica.org/departments/community-development/building-division"
+      },
+      {
+        "name": "Building Inspection Hotline",
+        "role": "City of Pacifica Building Inspection Hotline (schedule inspections)",
+        "phone": "(650) 737-1000",
+        "email": null,
+        "url": "https://www.cityofpacifica.org/departments/community-development/building-division"
+      }
+    ],
+    "confidence": 0.95,
+    "source_ids": [
+      "S1"
+    ],
+    "notes": null
+  },
+  "last_verified": "2026-11-28",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Building Division",
+      "url": "https://www.cityofpacifica.org/departments/community-development/building-division",
+      "publisher": "City of Pacifica",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S2",
+      "title": "SolarAPP+ (Solar Automated Permit Processing Plus)",
+      "url": "https://www.cityofpacifica.org/departments/community-development/building-division/solarapp",
+      "publisher": "City of Pacifica",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S3",
+      "title": "Online Permit Portal Submittals",
+      "url": "https://www.cityofpacifica.org/home/showpublisheddocument/780/638888864564200000",
+      "publisher": "City of Pacifica",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S4",
+      "title": "Citywide Fee Schedule FY 2025-26",
+      "url": "https://www.cityofpacifica.org/home/showpublisheddocument/20573/638863818072663193",
+      "publisher": "City of Pacifica",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S5",
+      "title": "Electric Rule 21",
+      "url": "https://www.cpuc.ca.gov/rule21",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S6",
+      "title": "Net Energy Metering and Net Billing",
+      "url": "https://www.cpuc.ca.gov/nem",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S7",
+      "title": "Net Billing Tariff",
+      "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/customer-generation/nem-revisit/net-billing-tariff",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "SGIP_HANDBOOK_2026",
+      "title": "2026 Self-Generation Incentive Program Handbook",
+      "url": "https://www.selfgenca.com/documents/handbook/2026",
+      "publisher": "Self-Generation Incentive Program Program Administrators",
+      "type": "program_administrator",
+      "accessed_date": "2026-08-26"
+    },
+    {
+      "id": "SGIP_METRICS_2026",
+      "title": "SGIP Program Metrics and Incentive Step Tracker",
+      "url": "https://www.selfgenca.com/home/program_metrics/",
+      "publisher": "Self-Generation Incentive Program Program Administrators",
+      "type": "program_administrator",
+      "accessed_date": "2026-08-26"
+    },
+    {
+      "id": "S10",
+      "title": "Services",
+      "url": "https://www.cityofpacifica.org/about-us/residents/services",
+      "publisher": "City of Pacifica",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    }
+  ]
+}
