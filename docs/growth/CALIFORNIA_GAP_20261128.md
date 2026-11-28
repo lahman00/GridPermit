@@ -34,3 +34,9 @@ Goal: add audited guides for California cities on the CEC permitting-status list
 - Test exceptions: Rolling Hills Estates, Yucca Valley and Loomis offer SolarAPP+ or Symbium on their own pages.
 - Build diff against live 852260b: added only the six guides and their Permit Path records; changed only the same aggregate pages as wave 1. 86-route manifest byte-identical; release-preservation output identical.
 - Held after audit: Pacifica, Weed (no City page names the utility), Lathrop (fee only in a 2023 bulletin), Ukiah (undated fee sheet), Isleton, Hidden Hills.
+
+## Wave 3: Piedmont
+- `/california/piedmont/solar-permit-guide/`, record `ca-alameda-piedmont-multi`, 12 of 15 after audit (97 pass / 14 edits / 1 fail, then a re-audit of 25 changed or new entries, all pass).
+- Fee: $559 residential solar (flat) in the schedule effective January 1, 2026, whose column is headed "Proposed Fee"; the City's news post of December 1, 2025 says the fee updates "were adopted by City Council in September". The page states both.
+- Utility: the City's Utilities page lists Ava Community Energy and PG&E; the guide asks the reader to check the electric bill.
+- Build diff against live d0a5027: added only the guide and its Permit Path record; same aggregate pages changed as before. 86-route manifest byte-identical; release-preservation output identical.

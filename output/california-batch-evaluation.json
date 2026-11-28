@@ -1,6 +1,6 @@
 {
   "state": "CA",
-  "generated_at": "2026-11-28T18:47:57.592Z",
+  "generated_at": "2026-11-28T19:15:34.142Z",
   "records": [
     {
       "record_id": "ca-los-angeles-claremont-sce",
@@ -268,23 +268,55 @@
         "blocked_url_with_capture"
       ],
       "readiness": "READY"
+    },
+    {
+      "record_id": "ca-alameda-piedmont-multi",
+      "state": "CA",
+      "city": "Piedmont",
+      "county": null,
+      "completeness_pct": 80,
+      "validation_score": 100,
+      "validation_status": "PASS",
+      "error_count": 0,
+      "warning_count": 0,
+      "populated_fields": [
+        "utility",
+        "city",
+        "permit_authority",
+        "permit_url",
+        "interconnection_url",
+        "battery_programs",
+        "required_documents",
+        "inspection_steps",
+        "eligibility_constraints",
+        "permit_fees",
+        "rebates",
+        "official_contacts"
+      ],
+      "missing_fields": [
+        "generation_supplier",
+        "county",
+        "timeline_days"
+      ],
+      "warning_categories": [],
+      "readiness": "READY"
     }
   ],
   "aggregate": {
-    "average_completeness_pct": 81.7,
+    "average_completeness_pct": 81.5,
     "average_validation_score": 99.4,
     "fields_most_often_missing": [
       {
         "field": "county",
-        "missing_in_records": 8
+        "missing_in_records": 9
       },
       {
         "field": "generation_supplier",
-        "missing_in_records": 5
+        "missing_in_records": 6
       },
       {
         "field": "timeline_days",
-        "missing_in_records": 5
+        "missing_in_records": 6
       },
       {
         "field": "rebates",
@@ -301,7 +333,8 @@
       "ca-glenn-willows-pge",
       "ca-san-bernardino-yucca-valley-multi",
       "ca-los-angeles-signal-hill-sce",
-      "ca-placer-loomis-multi"
+      "ca-placer-loomis-multi",
+      "ca-alameda-piedmont-multi"
     ],
     "limited_for_now": [],
     "not_ready": []
