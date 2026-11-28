@@ -70,12 +70,13 @@ test("the report reconciles every locality into a published or suppressed partit
 	// Wave 4: Poncha Springs, Idaho Springs and Fort Lupton: 464 records, 402 routes.
 	// Wave 5: Dacono and Vail: 466 records, 404 routes.
 	// 2026-11-28 California gap wave 1: Claremont and Bell Gardens (audited): 468 records, 406 routes.
-	assert.equal(pack.summary.record_count, 468);
-	assert.equal(pack.records.length, 468);
-	assert.equal(pack.summary.published_route_count, 406);
+	// Wave 2: Signal Hill, Needles, Rolling Hills Estates, Willows, Yucca Valley and Loomis: 474 records, 412 routes.
+	assert.equal(pack.summary.record_count, 474);
+	assert.equal(pack.records.length, 474);
+	assert.equal(pack.summary.published_route_count, 412);
 	assert.equal(pack.summary.suppressed_record_count, 62);
 	assert.equal(pack.summary.published_route_count + pack.summary.suppressed_record_count, pack.summary.record_count);
-	assert.equal(pack.summary.recorded_ready_count, 406);
+	assert.equal(pack.summary.recorded_ready_count, 412);
 	assert.equal(pack.summary.recorded_limited_count, 60);
 	assert.equal(pack.summary.recorded_not_ready_count, 2);
 	// The 2026-10-08 READY refresh added one current, primary-source-backed field
@@ -83,7 +84,7 @@ test("the report reconciles every locality into a published or suppressed partit
 	// Loma Linda, Lodi, Shasta Lake, New Castle County, Ann Arbor, Oklahoma City
 	// and Salt Lake City). All nine now recompute at 80% / READY without changing
 	// their published route state.
-	assert.equal(pack.summary.recomputed_ready_count, 405);
+	assert.equal(pack.summary.recomputed_ready_count, 411);
 	assert.equal(pack.summary.recomputed_limited_count, 61);
 	assert.equal(pack.summary.recomputed_not_ready_count, 2);
 	// ca-riverside-corona-multi graduated into this disagreement set once its

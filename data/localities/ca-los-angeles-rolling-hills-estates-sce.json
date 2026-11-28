@@ -1,0 +1,385 @@
+{
+  "record_id": "ca-los-angeles-rolling-hills-estates-sce",
+  "schema_version": "1.4.0",
+  "state": "CA",
+  "utility": {
+    "value": "Southern California Edison (SCE)",
+    "confidence": 0.85,
+    "source_ids": [
+      "S3"
+    ],
+    "notes": "The City's Electricity page is titled Southern California Edison (SCE) and Clean Power Alliance (CPA). It tells new residents, and residents who move to a new address, to contact SCE to turn on electrical service. Check the utility named on your electric bill before you plan interconnection."
+  },
+  "generation_supplier": {
+    "value": {
+      "name": "Clean Power Alliance",
+      "type": "cca",
+      "notes": "The City says new Rolling Hills Estates customers are automatically enrolled in Clean Power Alliance, and the City selected the 100% Green Power Product as its preferred energy option. Any customer may opt out of Clean Power Alliance service at any time."
+    },
+    "confidence": 0.85,
+    "source_ids": [
+      "S3"
+    ],
+    "notes": null
+  },
+  "city": {
+    "value": "Rolling Hills Estates",
+    "confidence": 0.95,
+    "source_ids": [
+      "S1"
+    ],
+    "notes": null
+  },
+  "county": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City's pages do not state which county Rolling Hills Estates is in."
+  },
+  "permit_authority": {
+    "value": "City of Rolling Hills Estates Building & Safety Division (Willdan)",
+    "confidence": 0.9,
+    "source_ids": [
+      "S1"
+    ],
+    "notes": "The City's Building & Safety Division regulates construction and issues building and electrical permits. The City is a contract city and uses Willdan for Building and Safety services. Battery storage plans must be reviewed and approved by the Los Angeles County Fire Prevention Bureau before they are submitted to Building & Safety. Any project with an energy storage system must also complete an inspection with the Los Angeles County Fire Department, Fire Prevention Division."
+  },
+  "permit_url": {
+    "value": "https://www.rollinghillsestates.gov/departments/planning/building-safety-plan-checks",
+    "confidence": 0.9,
+    "source_ids": [
+      "S1"
+    ],
+    "notes": "This City page describes the SolarAPP+ path and the regular electronic permit process. For a regular permit, send the form and required plans by email to planning@rollinghillsestates.gov."
+  },
+  "interconnection_url": {
+    "value": "https://www.cpuc.ca.gov/rule21",
+    "confidence": 0.6,
+    "source_ids": [
+      "S7",
+      "S8",
+      "S5"
+    ],
+    "notes": "This is the California Public Utilities Commission page on Electric Rule 21, the tariff for connecting generation facilities to an investor-owned utility's system. If your electric utility is SCE, SCE administers its own version of Rule 21, and the CPUC says to use the contact information on the utility's interconnection website for utility-specific questions. If your electric utility is SCE, the CPUC says net billing customer-generators must take service on an electrification time-of-use rate, currently TOU-D-PRIME for SCE. Residential SCE customers who apply to interconnect NBT facilities before the end of 2027 receive slightly higher-than-normal bill credits for exported energy for nine years. Customers who are required to add solar (for example, by California's building code for new construction) do not receive this adder. Clean Power Alliance says customers who apply to connect a solar system after August 31, 2023 are enrolled in CPA's Solar Billing Plan on the generation side of the bill and SCE's Solar Billing Plan on the delivery side. The utility's permission to operate is separate from the City permit and inspections."
+  },
+  "battery_programs": {
+    "value": [
+      {
+        "name": "California SGIP - current category and budget check required",
+        "administrator": "Applicable SGIP Program Administrator",
+        "description": "The 2026 SGIP Handbook set December 30, 2025 as the deadline to submit new applications to the ratepayer-funded SGIP budgets and as the date all ratepayer-funded SGIP waitlists close. For the AB 209 funded budget, the deadline to submit new applications and waitlist applications is June 30, 2028. The 2026 SGIP rate table publishes $3.10/W for solar and $1.10/Wh for storage in applicable Residential Solar and Storage Equity categories. The 2026 SGIP Handbook sets eligibility requirements for each budget category. The SGIP Program Metrics page shows funding availability and step status for each budget category and Program Administrator, and it is updated nightly. Check that page for the current status of a category.",
+        "value_usd_per_kwh": null,
+        "value_usd_flat": null,
+        "value_usd_per_watt": 3.1,
+        "eligibility": "The 2026 SGIP Handbook sets eligibility requirements for each budget category. They include the Host Customer's utility, low-income housing and household income pathways for the Equity Budget, and equipment rules such as safety certification by a nationally recognized testing laboratory (NRTL).",
+        "url": "https://www.selfgenca.com/home/program_metrics/",
+        "effective_from": null,
+        "expires_on": null,
+        "status": "unknown"
+      }
+    ],
+    "confidence": 0.9,
+    "source_ids": [
+      "SGIP_HANDBOOK_2026",
+      "SGIP_METRICS_2026"
+    ],
+    "notes": "The 2026 SGIP Handbook says the SGIP is subject to change in whole or in part at any time without prior notice. This page does not say whether a household qualifies or whether funds are available in its category."
+  },
+  "required_documents": {
+    "value": [
+      {
+        "name": "Plans for the solar PV system (unless the project qualifies for SolarAPP+)",
+        "required_when": "Required unless the project qualifies for SolarAPP+ submittal.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Plans for a solar battery storage system (unless the project qualifies for SolarAPP+)",
+        "required_when": "Required unless the project qualifies for SolarAPP+ submittal.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Los Angeles County Fire Prevention Bureau approval of battery storage plans",
+        "required_when": "Battery storage plans must be reviewed and approved by the Los Angeles County Fire Prevention Bureau before they are submitted to Building & Safety.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Application form for the project type",
+        "required_when": "Sent by email with the required plans for a regular permit.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "HOA review form, if HOA review is required",
+        "required_when": "If required.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Current business license",
+        "required_when": null,
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Minor Work Zone Form and Underground Utility Waiver Request Form, for panel upgrades with an overhead service line",
+        "required_when": "Electrical panel upgrades for properties with an overhead electrical service line.",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "confidence": 0.8,
+    "source_ids": [
+      "S1"
+    ],
+    "notes": "Projects that qualify for SolarAPP+ are submitted through the SolarAPP+ platform instead, without a full plan diagram."
+  },
+  "inspection_steps": {
+    "value": [
+      "For a SolarAPP+ project, a licensed contractor registers and submits the design through SolarAPP+, and the permit is issued once all fees have been paid.",
+      "For a regular permit, email the form and plans to planning@rollinghillsestates.gov; once Planning has approved the project, forward the application materials to bkoch@willdan.com.",
+      "Building and Safety confirms the permit fees by email, and permits are issued electronically once the check is received.",
+      "If the project includes battery storage, schedule an inspection with the Los Angeles County Fire Department, Fire Prevention Division, Carson office.",
+      "Schedule the City Building and Safety inspection for compliance with the CA Building Codes, giving the job address, permit number, type of inspection and requested day.",
+      "Keep a printed or digital copy of the permit approval and job card on site. For a SolarAPP+ project, failure to have the approved SolarAPP+ issued permit will result in a failed inspection and possible reinspection fee.",
+      "If the project includes battery storage, pass the Los Angeles County Fire inspection before using the PV and battery installation."
+    ],
+    "confidence": 0.75,
+    "source_ids": [
+      "S1",
+      "S7"
+    ],
+    "notes": "The City's page gives two ways to request inspections: email Manny.Rodriguez@willdan.com by 3pm for the next day, at least 24 hours in advance, or call or text (562) 727-1848, 2 to 3 days in advance before 3:00 p.m. The same page lists different inspection days in different sections (Tuesdays through Fridays; Tuesday, Wednesday and Thursday only; and Tuesday, Thursday and Friday), so confirm the day when you request."
+  },
+  "timeline_days": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City does not publish a review time in days; it says SolarAPP+ offers instant permit issuance for qualifying projects."
+  },
+  "eligibility_constraints": {
+    "value": {
+      "property_types": [
+        "detached one- and two-family dwellings and townhomes not more than three stories (SolarAPP+ path)"
+      ],
+      "system_size_kw_ac_max": null,
+      "system_size_kw_dc_max": null,
+      "thermal_capacity_kw_max": null,
+      "program_or_pathway": "SolarAPP+ automated review and instant permit, or a regular Building Permit",
+      "other_conditions": [
+        "Licensed contractors or installers may use SolarAPP+; non-licensed owner-builders must apply for a regular Building Permit.",
+        "SolarAPP+ covers qualifying residential, roof-mounted PV systems and systems with battery storage; all other solar installations need a regular Building Permit.",
+        "The City's SolarAPP PV eligibility checklist (09/08/2022) covers new rooftop residential retrofit PV systems installed by a contractor with all required licenses.",
+        "The checklist allows services up to 400A and excludes sites with existing PV or ESS, ground mounted systems, wood shake or wood shingle roofs and multi-family or R-2 buildings.",
+        "All PV and battery systems must comply with the latest Los Angeles County Fire Code."
+      ]
+    },
+    "confidence": 0.8,
+    "source_ids": [
+      "S1",
+      "S4"
+    ],
+    "notes": null
+  },
+  "permit_fees": {
+    "value": [
+      {
+        "name": "Photovoltaic (PV) permit, residential, 10kWth or less",
+        "amount_usd": 477.4,
+        "unit": "each",
+        "notes": "From the City's FY 26_27 fee schedule, which prints the unit as kWth."
+      },
+      {
+        "name": "Photovoltaic (PV) permit, residential, each additional kWth",
+        "amount_usd": 15.9,
+        "unit": "each additional kWth",
+        "notes": null
+      },
+      {
+        "name": "Power Apparatus or Energy Storage System (ESS), rating over 3 and not over 10",
+        "amount_usd": 114,
+        "unit": "each",
+        "notes": "The schedule does not say whether a battery installed with solar needs this separate fee."
+      },
+      {
+        "name": "Power Apparatus or Energy Storage System (ESS), rating over 10 and not over 50",
+        "amount_usd": 171,
+        "unit": "each",
+        "notes": null
+      }
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S2",
+      "S1"
+    ],
+    "notes": "The City says its updated Community Development fee schedule went into effect on July 1, 2026, and the City Council adopted Resolution No. 2637 on July 28, 2026 for the Fiscal Year 2026 to 27 schedule. For SolarAPP+ projects, SolarAPP+ charges a processing fee and all permit fees are collected through the platform."
+  },
+  "rebates": {
+    "value": [
+      {
+        "name": "Clean Power Alliance Sun Storage Rebate",
+        "administrator": "Clean Power Alliance",
+        "description": "Clean Power Alliance says the base incentive increased from $750 to $2,000 for new reservation or claim applications submitted on or after 9/1/2026, with up to $3,500 toward an eligible battery. Homes in areas often affected by Public Safety Power Shutoff events can earn an additional $1,250, and Medical Baseline, CARE or FERA customers an additional $250. The City's Building & Safety page still describes the rebate as up to $750 ($250 extra for income-eligible). Confirm the current amount with Clean Power Alliance before you apply. Incentives are first-come first-served with limited funding.",
+        "value_usd_per_kwh": null,
+        "value_usd_flat": 2000,
+        "value_usd_per_watt": null,
+        "eligibility": "All CPA customers are eligible for the base incentive amount. A CSLB-licensed contractor must install the battery, and you can apply before or up to three months after installing an eligible battery.",
+        "url": "https://cleanpoweralliance.org/sun-storage-rebate/",
+        "effective_from": "2026-09-01",
+        "expires_on": null,
+        "status": "active"
+      }
+    ],
+    "confidence": 0.75,
+    "source_ids": [
+      "S6",
+      "S1"
+    ],
+    "notes": null
+  },
+  "official_contacts": {
+    "value": [
+      {
+        "name": "City of Rolling Hills Estates Building & Safety Division",
+        "role": "City of Rolling Hills Estates Building & Safety Division (permit questions), 4045 Palos Verdes Drive North, Rolling Hills Estates, CA 90274",
+        "phone": "(310) 377-1577, ext. 105",
+        "email": "planning@rollinghillsestates.gov",
+        "url": "https://www.rollinghillsestates.gov/departments/planning/building-safety-plan-checks"
+      },
+      {
+        "name": "Building inspections (Willdan)",
+        "role": "City of Rolling Hills Estates building inspections (Willdan)",
+        "phone": "(562) 727-1848",
+        "email": "Manny.Rodriguez@willdan.com",
+        "url": null
+      },
+      {
+        "name": "Sarkis Nazerian, Building Official",
+        "role": "Building Official (building code questions)",
+        "phone": null,
+        "email": "SNazerian@willdan.com",
+        "url": null
+      },
+      {
+        "name": "Los Angeles County Fire Prevention Bureau",
+        "role": "Los Angeles County Fire Prevention Bureau (battery storage plan approval)",
+        "phone": "(310) 830-9596",
+        "email": null,
+        "url": null
+      },
+      {
+        "name": "Southern California Edison (SCE)",
+        "role": "SCE (turning on electrical service)",
+        "phone": "800-655-4555",
+        "email": null,
+        "url": null
+      },
+      {
+        "name": "Clean Power Alliance",
+        "role": "Clean Power Alliance (energy options)",
+        "phone": "888-585-3788",
+        "email": null,
+        "url": null
+      }
+    ],
+    "confidence": 0.9,
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "notes": null
+  },
+  "last_verified": "2026-11-28",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Building & Safety Division",
+      "url": "https://www.rollinghillsestates.gov/departments/planning/building-safety-plan-checks",
+      "publisher": "City of Rolling Hills Estates",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S2",
+      "title": "Community Development fee schedule FY 26_27 (Building Permit & Plan Check)",
+      "url": "https://www.rollinghillsestates.gov/home/showpublisheddocument/22160/639220402674230000",
+      "publisher": "City of Rolling Hills Estates",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S3",
+      "title": "Electricity: Southern California Edison (SCE) & Clean Power Alliance (CPA)",
+      "url": "https://www.rollinghillsestates.gov/government/services-utilities/electricity",
+      "publisher": "City of Rolling Hills Estates",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S4",
+      "title": "SolarAPP PV Eligibility Checklist (09/08/2022)",
+      "url": "https://www.rollinghillsestates.gov/home/showpublisheddocument/21019/638156858073170000",
+      "publisher": "City of Rolling Hills Estates",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S5",
+      "title": "Solar / Net Energy Metering",
+      "url": "https://cleanpoweralliance.org/solar/",
+      "publisher": "Clean Power Alliance",
+      "type": "other_official",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S6",
+      "title": "Sun Storage Rebate",
+      "url": "https://cleanpoweralliance.org/sun-storage-rebate/",
+      "publisher": "Clean Power Alliance",
+      "type": "other_official",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S7",
+      "title": "Electric Rule 21: Generating Facility Interconnections",
+      "url": "https://www.cpuc.ca.gov/rule21",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S8",
+      "title": "Net Energy Metering and Net Billing",
+      "url": "https://www.cpuc.ca.gov/nem",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "SGIP_HANDBOOK_2026",
+      "title": "2026 Self-Generation Incentive Program Handbook",
+      "url": "https://www.selfgenca.com/documents/handbook/2026",
+      "publisher": "Self-Generation Incentive Program Program Administrators",
+      "type": "program_administrator",
+      "accessed_date": "2026-08-26"
+    },
+    {
+      "id": "SGIP_METRICS_2026",
+      "title": "SGIP Program Metrics and Incentive Step Tracker",
+      "url": "https://www.selfgenca.com/home/program_metrics/",
+      "publisher": "Self-Generation Incentive Program Program Administrators",
+      "type": "program_administrator",
+      "accessed_date": "2026-08-26"
+    }
+  ]
+}

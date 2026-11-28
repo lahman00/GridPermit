@@ -1,0 +1,174 @@
+{
+  "record_id": "ca-san-bernardino-yucca-valley-multi",
+  "file": "data/localities/ca-san-bernardino-yucca-valley-multi.json",
+  "validated_at": "2026-11-28",
+  "status": "REVIEW",
+  "score": 100,
+  "errors": [],
+  "warnings": [
+    {
+      "field": "permit_url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.yucca-valley.org/our-town/departments/community-development/building-and-safety/solarapp — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T17:03:14Z) is on record, no score penalty"
+    },
+    {
+      "field": "official_contacts[0].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.yucca-valley.org/our-town/departments/community-development/building-and-safety — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T17:03:06Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S3].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.yucca-valley.org/our-town/departments/community-development/building-and-safety/permit-applications-and-documents — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T17:03:21Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S4].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.yucca-valley.org/home/showpublisheddocument/2842/637009513980670000 — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T17:38:47Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S5].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.yucca-valley.org/home/showpublisheddocument/2834/637009513964230000 — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T17:38:57Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S12].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.yucca-valley.org/services/utilities — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T18:39:23Z) is on record, no score penalty"
+    }
+  ],
+  "recommendations": [
+    {
+      "field": "generation_supplier",
+      "message": "'generation_supplier' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    },
+    {
+      "field": "county",
+      "message": "'county' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    },
+    {
+      "field": "rebates",
+      "message": "'rebates' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    }
+  ],
+  "url_checks": [
+    {
+      "url": "https://www.yucca-valley.org/our-town/departments/community-development/building-and-safety/solarapp",
+      "checked_at": "2026-11-28T18:46:00.801Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T17:03:14Z",
+        "sha256": "6a714e16407aa702d01ae144f1a5d480ee989b0d391c9d7cfd829406792d494c",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.cpuc.ca.gov/rule21",
+      "checked_at": "2026-11-28T18:46:00.921Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.selfgenca.com/home/program_metrics/",
+      "checked_at": "2026-11-28T18:46:01.701Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.yucca-valley.org/our-town/departments/community-development/building-and-safety",
+      "checked_at": "2026-11-28T18:46:02.440Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T17:03:06Z",
+        "sha256": "e8b9d2bb833a7db1103a464aae5141bda9aceac024226204e962f5de5e079b3a",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.yucca-valley.org/our-town/departments/community-development/building-and-safety/permit-applications-and-documents",
+      "checked_at": "2026-11-28T18:46:02.529Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T17:03:21Z",
+        "sha256": "6c562c79abf60db14ffef3d44af3c4f2d54127c22a994f16cc9b614ab23bfd4d",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.yucca-valley.org/home/showpublisheddocument/2842/637009513980670000",
+      "checked_at": "2026-11-28T18:46:02.685Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T17:38:47Z",
+        "sha256": "d42fc86c3fc2bf3e6169cdaa1a3e064d2d245f30ae328dcacfdccf570fa13480",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.yucca-valley.org/home/showpublisheddocument/2834/637009513964230000",
+      "checked_at": "2026-11-28T18:46:02.760Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T17:38:57Z",
+        "sha256": "0dc5e3f0da34bd3781c46d464186023738d7dc7bd0f01256833eb839f436a348",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.cpuc.ca.gov/nem",
+      "checked_at": "2026-11-28T18:46:02.840Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/customer-generation/nem-revisit/net-billing-tariff",
+      "checked_at": "2026-11-28T18:46:03.617Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.selfgenca.com/documents/handbook/2026",
+      "checked_at": "2026-11-28T18:46:04.822Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.yucca-valley.org/services/utilities",
+      "checked_at": "2026-11-28T18:46:05.833Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T18:39:23Z",
+        "sha256": "de3e73b441ee29b364321b8afa2f58d1b4cec2805bfc1a32b83352057394ad69",
+        "method": "headless-browser"
+      }
+    }
+  ]
+}

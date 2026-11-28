@@ -1,0 +1,353 @@
+{
+  "record_id": "ca-san-bernardino-needles-npua",
+  "schema_version": "1.4.0",
+  "state": "CA",
+  "utility": {
+    "value": "Needles Public Utility Authority (NPUA)",
+    "confidence": 0.9,
+    "source_ids": [
+      "S4"
+    ],
+    "notes": "The City's Electric page says the Needles Public Utility Authority (NPUA) is responsible for managing all the City's utility services, including electricity, water and wastewater. The City bought the electric company from CP National in 1991, and since then the NPUA has overseen the management of all utilities in the City. The page does not explain how to check a particular address, so if you are unsure, check the utility named on your electric bill."
+  },
+  "generation_supplier": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City's Electric page does not describe a generation supplier separate from the NPUA."
+  },
+  "city": {
+    "value": "Needles",
+    "confidence": 0.95,
+    "source_ids": [
+      "S2"
+    ],
+    "notes": null
+  },
+  "county": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City's permit pages do not state which county Needles is in."
+  },
+  "permit_authority": {
+    "value": "City of Needles Building and Safety Department",
+    "confidence": 0.9,
+    "source_ids": [
+      "S2",
+      "S3"
+    ],
+    "notes": "The Building and Safety Department provides plan review and building inspection services. Under the City's solar ordinance, the building official reviews a small residential rooftop solar application, confirms it is complete, approves it and issues the required permits."
+  },
+  "permit_url": {
+    "value": "https://cityofneedles.com/Departments/Development-Services/Building-and-Safety/Building-Permit",
+    "confidence": 0.85,
+    "source_ids": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "notes": "This is the City's Building Permit page. The Building and Safety page says construction project applications can be submitted online through the City's permitting platform, and the Building Permit page says online submissions are allowed for all projects. The City's solar ordinance says solar permit applications are accepted by email, internet or facsimile. The solar application packet itself is the Solar Streamlined Application linked from the NPUA Electric page."
+  },
+  "interconnection_url": {
+    "value": "https://cityofneedles.com/wp-content/uploads/2022/06/City-of-Needles-Solar-Streamlined-Application-2022.pdf",
+    "confidence": 0.85,
+    "source_ids": [
+      "S3",
+      "S4"
+    ],
+    "notes": "This is the Solar Streamlined Application linked from the NPUA Electric page. Its cover letter says two enclosed forms, Interconnection of Distributed Generation and an Interconnect agreement, must be completed and signed by the owner of the parcel. The NPUA interconnection agreement says the customer-generator shall not commence parallel operation of the generator facility until NPUA gives written approval of the interconnection facilities. The City's solar ordinance says permit approval does not authorize connecting the system to the local utility provider's grid, and the applicant is responsible for obtaining that approval from the utility."
+  },
+  "battery_programs": {
+    "value": [
+      {
+        "name": "California SGIP - current category and budget check required",
+        "administrator": "Applicable SGIP Program Administrator",
+        "description": "The 2026 SGIP Handbook set December 30, 2025 as the deadline to submit new applications to the ratepayer-funded SGIP budgets and as the date all ratepayer-funded SGIP waitlists close. For the AB 209 funded budget, the deadline to submit new applications and waitlist applications is June 30, 2028. The 2026 SGIP rate table publishes $3.10/W for solar and $1.10/Wh for storage in applicable Residential Solar and Storage Equity categories. The 2026 SGIP Handbook sets eligibility requirements for each budget category. The SGIP Program Metrics page shows funding availability and step status for each budget category and Program Administrator, and it is updated nightly. Check that page for the current status of a category.",
+        "value_usd_per_kwh": null,
+        "value_usd_flat": null,
+        "value_usd_per_watt": 3.1,
+        "eligibility": "The 2026 SGIP Handbook sets eligibility requirements for each budget category. They include the Host Customer's utility, low-income housing and household income pathways for the Equity Budget, and equipment rules such as safety certification by a nationally recognized testing laboratory (NRTL).",
+        "url": "https://www.selfgenca.com/home/program_metrics/",
+        "effective_from": null,
+        "expires_on": null,
+        "status": "unknown"
+      }
+    ],
+    "confidence": 0.9,
+    "source_ids": [
+      "SGIP_HANDBOOK_2026",
+      "SGIP_METRICS_2026"
+    ],
+    "notes": "The 2026 SGIP Handbook says the SGIP is subject to change in whole or in part at any time without prior notice. This page does not say whether a household qualifies or whether funds are available in its category."
+  },
+  "required_documents": {
+    "value": [
+      {
+        "name": "Exhibit A: Checklist for Expedited Solar Residential Rooftop Project",
+        "required_when": "Part of the application package for a small residential rooftop system under the City's solar ordinance.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "Exhibit B-1: Standard Plan, Simplified Central/String Inverter System",
+        "required_when": "Part of the application package for a small residential rooftop system under the City's solar ordinance.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "Exhibit B-2: Standard Plan, Simplified Micro inverter and ACM System",
+        "required_when": "Part of the application package for a small residential rooftop system under the City's solar ordinance.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "Exhibit C: Structural Criteria for Rooftop Solar, with supporting documentation (if required)",
+        "required_when": "Part of the application package for a small residential rooftop system under the City's solar ordinance. The Exhibit A checklist asks for it to be attached if required.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "Exhibit D: building permit application with interconnection agreement application",
+        "required_when": "Part of the application package for a small residential rooftop system under the City's solar ordinance.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "Construction permit application listing the project valuation",
+        "required_when": "Required by the Building Department for the project.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "Full stamped engineered plans",
+        "required_when": "Required with the streamlined application.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "Roof layout diagram showing panels, clear access pathways, disconnect locations and roof access points",
+        "required_when": "Listed under the fire safety requirements of the Exhibit A checklist.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "NPUA Interconnection of Distributed Generation form and Interconnect agreement, signed by the parcel owner",
+        "required_when": "Both forms must be completed and signed by the owner of the parcel.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "Signed acknowledgment of the homeowner solar guide",
+        "required_when": "The packet's solar guide for the homeowner requires signatures of acknowledgment.",
+        "source_ids": [
+          "S3"
+        ]
+      },
+      {
+        "name": "PDF plans and documents with digital signatures and stamps (online submittal)",
+        "required_when": "When submitting online, include PDF versions of all plans and documents.",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S3",
+      "S1"
+    ],
+    "notes": "The City's streamlined solar letter says Exhibits A through D must be submitted with the application; otherwise the application is considered incomplete and is returned. The ordinance says incomplete applications are returned with written notification identifying the deficiencies."
+  },
+  "inspection_steps": {
+    "value": [
+      "Submit the complete streamlined solar packet, including Exhibits A through D and full stamped engineered plans, to the City by email, internet or facsimile.",
+      "Pay the plan review fee when the application is submitted.",
+      "The building official reviews the application, confirms it is complete and issues the required permits.",
+      "Pay the building permit fee and any other fees due at permit issuance.",
+      "Install the system and request the City inspection.",
+      "Pass the single City inspection; if the system fails, a subsequent inspection is authorized.",
+      "Get written approval of the interconnection facilities from NPUA before starting parallel operation of the system."
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S3",
+      "S2"
+    ],
+    "notes": "The ordinance says only one inspection is required for a small residential rooftop solar system, done in a timely manner. The City permit and inspection are separate from NPUA's written interconnection approval, and the ordinance says permit approval does not authorize connecting to the utility grid."
+  },
+  "timeline_days": {
+    "value": {
+      "min_days": null,
+      "max_days": 5,
+      "notes": "The City's streamlined solar letter says that once the entire packet is submitted with a complete set of engineered stamped plans, the City has five (5) days to review and approve the project. If any piece is missing, the project is returned."
+    },
+    "confidence": 0.75,
+    "source_ids": [
+      "S3"
+    ],
+    "notes": "The letter does not say whether the five days are business or calendar days."
+  },
+  "eligibility_constraints": {
+    "value": {
+      "property_types": [
+        "one-family dwelling",
+        "two-family dwelling"
+      ],
+      "system_size_kw_ac_max": 10,
+      "system_size_kw_dc_max": null,
+      "thermal_capacity_kw_max": null,
+      "program_or_pathway": "City of Needles streamlined solar process for small residential rooftop systems",
+      "other_conditions": [
+        "The Exhibit A checklist for expedited permitting covers systems of 10 kW AC CEC rating or less, roof-mounted on a one- or two-family dwelling or accessory structure, that are utility interactive and without battery storage.",
+        "If any checklist item is checked no, the design must be revised to fit the checklist; otherwise the application may go through the standard process.",
+        "For a system over 10 kW, the City's letter says to go through the planning department because additional permits are needed.",
+        "The City's solar letter says a licensed contractor must pull the permits, while the City's Building Permit page describes owner-builder permits for construction generally. Ask Building and Safety before applying as an owner-builder for solar.",
+        "Contractors must be licensed and bonded by the State of California and have a City of Needles business license.",
+        "Plans left for checking expire in 180 days unless an extension is requested in writing and granted by the Building Official."
+      ]
+    },
+    "confidence": 0.85,
+    "source_ids": [
+      "S3",
+      "S1"
+    ],
+    "notes": "The size and property limits are from the Exhibit A checklist for the expedited process."
+  },
+  "permit_fees": {
+    "value": [
+      {
+        "name": "Building permit and inspection fee",
+        "amount_usd": 0.0162,
+        "unit": "x project valuation",
+        "notes": "Printed as \"$.0162 x Value\", with valuation determined by current California Building Code building valuation data."
+      },
+      {
+        "name": "Building permit extension",
+        "amount_usd": 166,
+        "unit": "per applicant",
+        "notes": null
+      },
+      {
+        "name": "Other inspections and fees, including inspections outside normal business hours",
+        "amount_usd": 254,
+        "unit": "per hour, minimums apply",
+        "notes": "Inspections outside normal business hours have a 2 hour minimum charge."
+      }
+    ],
+    "confidence": 0.7,
+    "source_ids": [
+      "S5",
+      "S3",
+      "S1"
+    ],
+    "notes": "The City's streamlined solar letter says a building permit fee and review fee will be required, and the construction permit application must list the project valuation. The City's Adopted Fees and Service Charges FY26 (Resolution 2025-30) set Building Permits/Inspection based on value, and Building Plan Check at 65% of the Building Permit Fee. The schedule has no separate solar line and is labeled FY26, so confirm with Building and Safety that it is the current schedule. The Building Permit page says a plan review fee is paid when the application is submitted, and building fees, school district fees and impact fees may be due at permit issuance."
+  },
+  "rebates": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City's solar ordinance mentions a Needles Rebate Program in the title of Exhibit D, but the City's Electric page and solar packet do not describe a current solar rebate."
+  },
+  "official_contacts": {
+    "value": [
+      {
+        "name": "City of Needles Building and Safety Department",
+        "role": "City of Needles Building and Safety Department (solar permits and inspections)",
+        "phone": "(760) 326-2115 x135",
+        "email": null,
+        "url": "https://cityofneedles.com/services/building-safety/"
+      },
+      {
+        "name": "Elena Galindo",
+        "role": "Building Department questions on streamlined solar applications",
+        "phone": null,
+        "email": "egalindo@cityofneedles.com",
+        "url": "https://cityofneedles.com/wp-content/uploads/2022/06/City-of-Needles-Solar-Streamlined-Application-2022.pdf"
+      },
+      {
+        "name": "Rainie Torrance",
+        "role": "Utility Manager, Needles Public Utility Authority (listed on the City's Electric page)",
+        "phone": "(760) 326-2115 ext.140",
+        "email": "rtorrance@cityofneedles.com",
+        "url": "https://cityofneedles.com/departments/utilities/electric/"
+      }
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S2",
+      "S3",
+      "S4",
+      "S1"
+    ],
+    "notes": "Building and Safety office hours are 8:30 a.m. to 4:30 p.m. For a fee estimate, the Building Permit page gives (760) 326-5740, ext 128, or option 5."
+  },
+  "last_verified": "2026-11-28",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Building Permit",
+      "url": "https://cityofneedles.com/Departments/Development-Services/Building-and-Safety/Building-Permit",
+      "publisher": "City of Needles",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S2",
+      "title": "Building and Safety",
+      "url": "https://cityofneedles.com/services/building-safety/",
+      "publisher": "City of Needles",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S3",
+      "title": "Solar Streamlined Application (cover letter, Ordinance 572-AC, Exhibits A to D, NPUA interconnection forms)",
+      "url": "https://cityofneedles.com/wp-content/uploads/2022/06/City-of-Needles-Solar-Streamlined-Application-2022.pdf",
+      "publisher": "City of Needles",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S4",
+      "title": "Electric (Needles Public Utility Authority)",
+      "url": "https://cityofneedles.com/departments/utilities/electric/",
+      "publisher": "Needles Public Utility Authority",
+      "type": "utility",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S5",
+      "title": "Adopted Fees and Service Charges FY26 (Resolution 2025-30)",
+      "url": "https://cityofneedles.com/wp-content/uploads/2025/07/ADOPTED-FEES-SERVICE-CHARGES-FY26-RESOLUTION-2025-30.pdf",
+      "publisher": "City of Needles",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "SGIP_HANDBOOK_2026",
+      "title": "2026 Self-Generation Incentive Program Handbook",
+      "url": "https://www.selfgenca.com/documents/handbook/2026",
+      "publisher": "Self-Generation Incentive Program Program Administrators",
+      "type": "program_administrator",
+      "accessed_date": "2026-08-26"
+    },
+    {
+      "id": "SGIP_METRICS_2026",
+      "title": "SGIP Program Metrics and Incentive Step Tracker",
+      "url": "https://www.selfgenca.com/home/program_metrics/",
+      "publisher": "Self-Generation Incentive Program Program Administrators",
+      "type": "program_administrator",
+      "accessed_date": "2026-08-26"
+    }
+  ]
+}
