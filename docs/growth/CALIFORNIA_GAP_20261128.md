@@ -40,3 +40,13 @@ Goal: add audited guides for California cities on the CEC permitting-status list
 - Fee: $559 residential solar (flat) in the schedule effective January 1, 2026, whose column is headed "Proposed Fee"; the City's news post of December 1, 2025 says the fee updates "were adopted by City Council in September". The page states both.
 - Utility: the City's Utilities page lists Ava Community Energy and PG&E; the guide asks the reader to check the electric bill.
 - Build diff against live d0a5027: added only the guide and its Permit Path record; same aggregate pages changed as before. 86-route manifest byte-identical; release-preservation output identical.
+
+## Wave 4: Pacifica, Weed, Canyon Lake (2026-11-29)
+| Guide | Record | Fields after audit |
+|---|---|---|
+| `/california/pacifica/solar-permit-guide/` | `ca-san-mateo-pacifica-multi` | 12 |
+| `/california/weed/solar-permit-guide/` | `ca-siskiyou-weed-multi` | 12 |
+| `/california/canyon-lake/solar-permit-guide/` | `ca-riverside-canyon-lake-multi` | 12 |
+
+- All three were first held in audit and re-audited after targeted captures: Pacifica's City Services page lists PG&E for electricity; Weed's City-hosted General Plan Background Report (prepared by a Cal Poly planning studio, January 2016) names Pacific Power, and the City's About Us page names Siskiyou County; Canyon Lake's FY 2026-2027 Citywide Fee Schedule ($478.00 residential PV) replaced the FY 2025-26 fee, and its id moved to `-multi`.
+- Build diff against live 6c0c783: added only the three guides and their Permit Path records; same aggregate pages changed as before. 86-route manifest byte-identical; release-preservation output identical.

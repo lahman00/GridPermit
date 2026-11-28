@@ -1,6 +1,6 @@
 {
   "state": "CA",
-  "generated_at": "2026-11-28T19:15:34.142Z",
+  "generated_at": "2026-11-28T22:08:42.813Z",
   "records": [
     {
       "record_id": "ca-los-angeles-claremont-sce",
@@ -300,27 +300,125 @@
       ],
       "warning_categories": [],
       "readiness": "READY"
+    },
+    {
+      "record_id": "ca-san-mateo-pacifica-multi",
+      "state": "CA",
+      "city": "Pacifica",
+      "county": null,
+      "completeness_pct": 80,
+      "validation_score": 100,
+      "validation_status": "REVIEW",
+      "error_count": 0,
+      "warning_count": 5,
+      "populated_fields": [
+        "utility",
+        "city",
+        "permit_authority",
+        "permit_url",
+        "interconnection_url",
+        "battery_programs",
+        "required_documents",
+        "inspection_steps",
+        "timeline_days",
+        "eligibility_constraints",
+        "permit_fees",
+        "official_contacts"
+      ],
+      "missing_fields": [
+        "generation_supplier",
+        "county",
+        "rebates"
+      ],
+      "warning_categories": [
+        "blocked_url_with_capture"
+      ],
+      "readiness": "READY"
+    },
+    {
+      "record_id": "ca-siskiyou-weed-multi",
+      "state": "CA",
+      "city": "Weed",
+      "county": "Siskiyou County",
+      "completeness_pct": 80,
+      "validation_score": 100,
+      "validation_status": "PASS",
+      "error_count": 0,
+      "warning_count": 0,
+      "populated_fields": [
+        "utility",
+        "city",
+        "county",
+        "permit_authority",
+        "permit_url",
+        "interconnection_url",
+        "battery_programs",
+        "required_documents",
+        "inspection_steps",
+        "eligibility_constraints",
+        "permit_fees",
+        "official_contacts"
+      ],
+      "missing_fields": [
+        "generation_supplier",
+        "timeline_days",
+        "rebates"
+      ],
+      "warning_categories": [],
+      "readiness": "READY"
+    },
+    {
+      "record_id": "ca-riverside-canyon-lake-multi",
+      "state": "CA",
+      "city": "Canyon Lake",
+      "county": null,
+      "completeness_pct": 80,
+      "validation_score": 100,
+      "validation_status": "PASS",
+      "error_count": 0,
+      "warning_count": 0,
+      "populated_fields": [
+        "utility",
+        "city",
+        "permit_authority",
+        "permit_url",
+        "interconnection_url",
+        "battery_programs",
+        "required_documents",
+        "inspection_steps",
+        "eligibility_constraints",
+        "permit_fees",
+        "rebates",
+        "official_contacts"
+      ],
+      "missing_fields": [
+        "generation_supplier",
+        "county",
+        "timeline_days"
+      ],
+      "warning_categories": [],
+      "readiness": "READY"
     }
   ],
   "aggregate": {
-    "average_completeness_pct": 81.5,
-    "average_validation_score": 99.4,
+    "average_completeness_pct": 81.1,
+    "average_validation_score": 99.6,
     "fields_most_often_missing": [
       {
         "field": "county",
-        "missing_in_records": 9
+        "missing_in_records": 11
       },
       {
         "field": "generation_supplier",
-        "missing_in_records": 6
+        "missing_in_records": 9
       },
       {
         "field": "timeline_days",
-        "missing_in_records": 6
+        "missing_in_records": 8
       },
       {
         "field": "rebates",
-        "missing_in_records": 4
+        "missing_in_records": 6
       }
     ]
   },
@@ -334,7 +432,10 @@
       "ca-san-bernardino-yucca-valley-multi",
       "ca-los-angeles-signal-hill-sce",
       "ca-placer-loomis-multi",
-      "ca-alameda-piedmont-multi"
+      "ca-alameda-piedmont-multi",
+      "ca-san-mateo-pacifica-multi",
+      "ca-siskiyou-weed-multi",
+      "ca-riverside-canyon-lake-multi"
     ],
     "limited_for_now": [],
     "not_ready": []

@@ -1,0 +1,156 @@
+{
+  "record_id": "ca-san-mateo-pacifica-multi",
+  "file": "data/localities/ca-san-mateo-pacifica-multi.json",
+  "validated_at": "2026-11-28",
+  "status": "REVIEW",
+  "score": 100,
+  "errors": [],
+  "warnings": [
+    {
+      "field": "permit_url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.cityofpacifica.org/departments/community-development/building-division/solarapp — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:28:50Z) is on record, no score penalty"
+    },
+    {
+      "field": "official_contacts[0].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.cityofpacifica.org/departments/community-development/building-division — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:28:45Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S3].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.cityofpacifica.org/home/showpublisheddocument/780/638888864564200000 — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T16:29:01Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S4].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.cityofpacifica.org/home/showpublisheddocument/20573/638863818072663193 — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T17:20:48Z) is on record, no score penalty"
+    },
+    {
+      "field": "sources[S10].url",
+      "category": "blocked_url_with_capture",
+      "message": "https://www.cityofpacifica.org/about-us/residents/services — HTTP 403: blocked/unverifiable, not confirmed broken — a browser capture of this URL (HTTP 200, 2026-11-28T21:52:35Z) is on record, no score penalty"
+    }
+  ],
+  "recommendations": [
+    {
+      "field": "generation_supplier",
+      "message": "'generation_supplier' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    },
+    {
+      "field": "county",
+      "message": "'county' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    },
+    {
+      "field": "rebates",
+      "message": "'rebates' is null — no recommendation to invent one; re-run the Data Collector once a verifiable official source is found."
+    }
+  ],
+  "url_checks": [
+    {
+      "url": "https://www.cityofpacifica.org/departments/community-development/building-division/solarapp",
+      "checked_at": "2026-11-28T21:58:48.718Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:28:50Z",
+        "sha256": "1618d8949074aa9d8ccad7a81125c26fc211cd32e9c8f686764bb90e0878dbdd",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.cpuc.ca.gov/rule21",
+      "checked_at": "2026-11-28T21:58:49.036Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.selfgenca.com/home/program_metrics/",
+      "checked_at": "2026-11-28T21:58:50.090Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.cityofpacifica.org/departments/community-development/building-division",
+      "checked_at": "2026-11-28T21:58:50.812Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:28:45Z",
+        "sha256": "84d331801ca31020560c646afb32fc5b05c6217a90fe99d7ea6aa536f009d9f6",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.cityofpacifica.org/home/showpublisheddocument/780/638888864564200000",
+      "checked_at": "2026-11-28T21:58:50.893Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T16:29:01Z",
+        "sha256": "5698f97a69d7595c636054dee86c36ed03c2c4548fe81733092c45d37cd26cdd",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.cityofpacifica.org/home/showpublisheddocument/20573/638863818072663193",
+      "checked_at": "2026-11-28T21:58:51.026Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T17:20:48Z",
+        "sha256": "81cb0acde8ffc9d87a12ad25ffa9215f6de57b3b0c19901f98395e39cc8f713f",
+        "method": "headless-browser"
+      }
+    },
+    {
+      "url": "https://www.cpuc.ca.gov/nem",
+      "checked_at": "2026-11-28T21:58:51.101Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.cpuc.ca.gov/industries-and-topics/electrical-energy/demand-side-management/customer-generation/nem-revisit/net-billing-tariff",
+      "checked_at": "2026-11-28T21:58:52.072Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.selfgenca.com/documents/handbook/2026",
+      "checked_at": "2026-11-28T21:58:53.122Z",
+      "status": "REACHABLE",
+      "http_status": 200,
+      "method": "HEAD",
+      "details": "HTTP 200"
+    },
+    {
+      "url": "https://www.cityofpacifica.org/about-us/residents/services",
+      "checked_at": "2026-11-28T21:58:54.172Z",
+      "status": "BLOCKED_OR_UNVERIFIABLE",
+      "http_status": 403,
+      "method": "HEAD",
+      "details": "HTTP 403: blocked/unverifiable, not confirmed broken",
+      "capture": {
+        "captured_at": "2026-11-28T21:52:35Z",
+        "sha256": "0904bad5dc4b3ea5829b8ff83d91b0773beb471e11d212a31bc815b7585e5519",
+        "method": "headless-browser"
+      }
+    }
+  ]
+}
