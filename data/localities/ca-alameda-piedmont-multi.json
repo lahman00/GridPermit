@@ -1,0 +1,388 @@
+{
+  "record_id": "ca-alameda-piedmont-multi",
+  "schema_version": "1.4.0",
+  "state": "CA",
+  "utility": {
+    "value": "Pacific Gas & Electric (PG&E) (check the utility named on your electric bill)",
+    "confidence": 0.75,
+    "source_ids": [
+      "S6"
+    ],
+    "notes": "The City's Utilities page lists Ava Community Energy (formerly East Bay Community Energy) under Electricity and Pacific Gas & Electric (PG&E) under Electricity / Gas. The page does not say what each company does or whether either one serves every address. Check the utility named on your electric bill."
+  },
+  "generation_supplier": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City's Utilities page lists Ava Community Energy under Electricity but does not say whether it supplies the electricity for Piedmont addresses."
+  },
+  "city": {
+    "value": "Piedmont",
+    "confidence": 0.95,
+    "source_ids": [
+      "S1"
+    ],
+    "notes": null
+  },
+  "county": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City's solar, permit, fee and utilities pages do not state which county Piedmont is in."
+  },
+  "permit_authority": {
+    "value": "City of Piedmont Planning & Building Department",
+    "confidence": 0.85,
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "notes": "You need a solar building permit if you are installing solar panels on your property. In California, you can only get a permit if you are a properly licensed California contractor or a property owner who is acting legally as an owner-builder."
+  },
+  "permit_url": {
+    "value": "https://piedmont.ca.gov/services/permits/building/types/solar",
+    "confidence": 0.9,
+    "source_ids": [
+      "S1",
+      "S2",
+      "S7"
+    ],
+    "notes": "Many residential solar projects now qualify for instant permit approval through the Instant (Symbium) Solar Permit, and the City's solar page also links to apply on eTRAKiT. A City handout for systems under 10 kW, which cites the 2019 California codes, describes emailing the permit application to solar@piedmont.ca.gov. The City's Apply for a building permit page says you need to apply online and that paper and email applications are no longer accepted."
+  },
+  "interconnection_url": {
+    "value": "https://www.cpuc.ca.gov/rule21",
+    "confidence": 0.6,
+    "source_ids": [
+      "S8",
+      "S9"
+    ],
+    "notes": "This is the California Public Utilities Commission (CPUC) page on Electric Rule 21, the tariff that describes the interconnection, operating and metering requirements for generation facilities to be connected to an investor-owned utility's distribution and transmission system. PG&E is one of the large investor-owned utilities under CPUC jurisdiction, and each investor-owned utility administers Rule 21 in its service territory and keeps its own version of the rule. For utility-specific interconnection questions, the CPUC says to contact the utility using the contact information on the utility's interconnection website. If your electric utility is PG&E, the CPUC says customers applying for interconnection since April 15, 2023 have taken service on the net billing tariff (NBT), which the utilities call the Solar Billing Plan. NBT customer-generators must take service on a specific time-of-use rate, and the rate currently approved for PG&E is E-ELEC. Residential PG&E customers who apply to interconnect NBT facilities before the end of 2027 receive slightly higher-than-normal bill credits for exported energy for nine years. Customers who are required to add solar (for example, by the building code for new construction) do not receive this adder. The original customer who interconnects a system under the NBT is guaranteed use of the NBT for nine years. The City's solar permit, building permit application and utilities pages do not describe the utility's interconnection steps or its permission to operate, which are separate from the City permit and the City inspection."
+  },
+  "battery_programs": {
+    "value": [
+      {
+        "name": "California SGIP - current category and budget check required",
+        "administrator": "Applicable SGIP Program Administrator",
+        "description": "The 2026 SGIP Handbook set December 30, 2025 as the deadline to submit new applications to the ratepayer-funded SGIP budgets and as the date all ratepayer-funded SGIP waitlists close. For the AB 209 funded budget, the deadline to submit new applications and waitlist applications is June 30, 2028. The 2026 SGIP rate table publishes $3.10/W for solar and $1.10/Wh for storage in applicable Residential Solar and Storage Equity categories. The 2026 SGIP Handbook sets eligibility requirements for each budget category. The SGIP Program Metrics page shows funding availability and step status for each budget category and Program Administrator, and it is updated nightly. Check that page for the current status of a category.",
+        "value_usd_per_kwh": null,
+        "value_usd_flat": null,
+        "value_usd_per_watt": 3.1,
+        "eligibility": "The 2026 SGIP Handbook sets eligibility requirements for each budget category. They include the Host Customer's utility, low-income housing and household income pathways for the Equity Budget, and equipment rules such as safety certification by a nationally recognized testing laboratory (NRTL).",
+        "url": "https://www.selfgenca.com/home/program_metrics/",
+        "effective_from": null,
+        "expires_on": null,
+        "status": "unknown"
+      }
+    ],
+    "confidence": 0.9,
+    "source_ids": [
+      "SGIP_HANDBOOK_2026",
+      "SGIP_METRICS_2026"
+    ],
+    "notes": "The 2026 SGIP Handbook says the SGIP is subject to change in whole or in part at any time without prior notice. This page does not say whether a household qualifies or whether funds are available in its category."
+  },
+  "required_documents": {
+    "value": [
+      {
+        "name": "Contractor or Owner-Builder Declarations",
+        "required_when": "Required for all projects.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Existing roof rafter size, spacing and span",
+        "required_when": null,
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Eligibility Checklist for Expedited PV (expedited review only)",
+        "required_when": "For consideration for expedited solar review, the project must meet all the requirements in the checklist.",
+        "source_ids": [
+          "S1",
+          "S3"
+        ]
+      },
+      {
+        "name": "Structural Criteria form (expedited review only)",
+        "required_when": "The expedited solar submittal must include it.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Main Panel Upgrade requirements from the Electrical permit type (if the work includes a main panel upgrade)",
+        "required_when": "If the scope of work includes a main panel upgrade, provide them with your solar submittal.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "Construction & Demolition Debris Recycling Statement (DRS) (projects over $50k)",
+        "required_when": "Projects over $50k.",
+        "source_ids": [
+          "S1"
+        ]
+      },
+      {
+        "name": "PV Installation Affidavit (completed at final inspection)",
+        "required_when": "To be completed at final inspection.",
+        "source_ids": [
+          "S1"
+        ]
+      }
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "notes": "When you apply online, you can upload documents with your application. If your application is not complete, this will extend the time it takes to issue your permit."
+  },
+  "inspection_steps": {
+    "value": [
+      "Enter your address into the search bar on the Symbium website to see if your project is eligible for the Instant (Symbium) Solar Permit.",
+      "If your project is eligible for the Instant (Symbium) Solar Permit, complete your application and pay permit fees on the Symbium website.",
+      "On the Instant (Symbium) Solar Permit path, Symbium submits your application to eTRAKiT automatically. Allow 3 days for processing.",
+      "Once you have your approval and an issued permit, download your approved drawings and permit card from eTRAKiT.",
+      "Keep the permit card and approved drawings on site during inspections.",
+      "Schedule your inspection through eTRAKiT.",
+      "Complete the PV Installation Affidavit at final inspection."
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "notes": "These steps are the City's instructions for the Instant (Symbium) Solar Permit; other solar projects apply on eTRAKiT. The City's solar permit, building permit application and utilities pages do not describe the utility's permission to operate, which is separate from the City's final inspection."
+  },
+  "timeline_days": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "The City's solar page does not publish a plan review time for solar permits. For the Instant (Symbium) Solar Permit, it says to allow 3 days for processing after Symbium submits the application to eTRAKiT."
+  },
+  "eligibility_constraints": {
+    "value": {
+      "property_types": [],
+      "system_size_kw_ac_max": null,
+      "system_size_kw_dc_max": null,
+      "thermal_capacity_kw_max": null,
+      "program_or_pathway": "Solar building permit, with Instant (Symbium) Solar Permit for eligible projects",
+      "other_conditions": [
+        "Many residential solar projects qualify for instant permit approval; enter your address on the Symbium website to see if your project is eligible.",
+        "For expedited solar review, the project must meet all the requirements in the Eligibility Checklist for Expedited PV, must be under 10kW and must not include a battery, and the submittal must include the Structural Criteria form.",
+        "The expedited checklist asks for a system size of 10 kW AC CEC rating or less and a utility-interactive system without battery storage. The City's solar page says the project must be under 10kW, so confirm with the Planning & Building Department if your system is exactly 10 kW.",
+        "If any checklist item is checked NO, revise the design to fit within the Eligibility Checklist, otherwise the permit application may go through the standard process.",
+        "Projects that include an energy storage system must include a disconnect near the main electric panel.",
+        "If the battery is installed inside enclosed spaces or rooms of a building, a smoke alarm/heat detector is required per the current edition of the CFC.",
+        "Batteries must be located 3ft minimum from any property line, and from any opening into the dwelling, basement or crawlspace, including doors, windows and vents.",
+        "In California, only a properly licensed California contractor or a property owner acting legally as an owner-builder can get a permit."
+      ]
+    },
+    "confidence": 0.85,
+    "source_ids": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "notes": "The 10 kW limit applies to expedited review; the City's solar page does not give a size limit for the Instant (Symbium) Solar Permit."
+  },
+  "permit_fees": {
+    "value": [
+      {
+        "name": "Solar Energy Related Permits, Residential",
+        "amount_usd": 559,
+        "unit": "flat",
+        "notes": "Listed in the column headed Proposed Fee of the Planning Building Department Fee Schedule, Effective January 1, 2026. The schedule prints no adoption resolution."
+      }
+    ],
+    "confidence": 0.8,
+    "source_ids": [
+      "S4",
+      "S5",
+      "S14"
+    ],
+    "notes": "The City's fee page says most building permit fees depend on the type and value of the work, and that solar permits are a flat fee. The same page says the total cost includes the permit and inspection fee, plan check fee, General Plan Maintenance Fee, Strong Motion Instrumentation Program (SMIP) fee, California SB 1473 Fee and records management fee. Fees are calculated automatically when you apply online on eTRAKiT. The fee schedule effective January 1, 2026 also lists SolarAPP+ at a flat $343 and Commercial at a flat $1,085 under Solar Energy Related Permits, and it does not say which line applies to an Instant (Symbium) Solar Permit. The schedule's fee column is headed Proposed Fee and the schedule prints no adoption resolution. A City news post titled New permit fees starting January 1 2026, posted on 12/01/2025, says the fee updates were adopted by City Council in September and that the new Planning & Building permit fees will go into effect on January 1. The same post says certain existing fees, such as solar permits, will be expanded into separate categories for residential and commercial projects, and that a complete list of new fees is available on the City's website at piedmont.ca.gov/permits. The City's fee page says Planning & Building permit fees are changing starting January 1, and it does not give the year. Confirm the current solar fee with the Planning & Building Department before you apply."
+  },
+  "rebates": {
+    "value": [
+      {
+        "name": "SGIP Residential Solar and Storage Equity",
+        "administrator": "Your utility's SGIP Program Administrator (PG&E for PG&E customers)",
+        "description": "SGIP offers incentives for installing paired solar and energy storage technology at low-income residential properties. The CPUC's fact sheet, which gives SGIP budget availability for 2025, says that depending on which category a customer is eligible for, they can receive $1,100 per kilowatt-hour (kWh) of storage and $3,100 per kilowatt (kW) of solar. The SGIP Advanced Payment Program offers 50 percent of the SGIP incentive upfront. Some customers may experience a waitlist for Residential Solar and Storage Equity project funding.",
+        "value_usd_per_kwh": null,
+        "value_usd_flat": null,
+        "value_usd_per_watt": null,
+        "eligibility": "The CPUC says these incentives are available to any low-income residential electric and/or gas customer in California. You must meet one of the criteria on the CPUC fact sheet. For a single-family home, the criteria are household income at or below 80 percent of Area Median Income, current participation in and eligibility for CARE, FERA or ESA, or past participation in or reserved incentives from the SASH or DAC-SASH program. For an apartment, the criteria are low-income housing with at least five rental units that is in a Disadvantaged Community (DAC) or where at least 80 percent of residents have incomes at or below 60 percent of Area Median Income, or a property that already participated in SOMAH or MASH.",
+        "url": "https://cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/self-generation-incentive-program/sgip-fact-sheet---residential-solar-and-storage-equity.pdf",
+        "effective_from": null,
+        "expires_on": null,
+        "status": "unknown"
+      }
+    ],
+    "confidence": 0.75,
+    "source_ids": [
+      "S10",
+      "S11",
+      "SGIP_HANDBOOK_2026",
+      "SGIP_METRICS_2026"
+    ],
+    "notes": "The 2026 SGIP Handbook set December 30, 2025 as the deadline to submit new applications to the ratepayer-funded SGIP budgets. For the AB 209 funded budget, the deadline to submit new applications and waitlist applications is June 30, 2028. On 11/28/2026 the SGIP Program Metrics tracker showed Waitlist status for both Program Administrators in the Residential Solar and Storage Equity - AB 209 Non-POU category. The City's solar page describes no City solar rebate or battery program."
+  },
+  "official_contacts": {
+    "value": [
+      {
+        "name": "City of Piedmont Planning & Building Department",
+        "role": "City of Piedmont Planning & Building Department (solar permit help)",
+        "phone": "(510) 420-3050",
+        "email": null,
+        "url": "https://piedmont.ca.gov/services/permits/building/types/solar"
+      },
+      {
+        "name": "City of Piedmont City Hall",
+        "role": "City of Piedmont City Hall, 120 Vista Avenue, Piedmont, CA 94611 (general City contact)",
+        "phone": "(510) 420-3040",
+        "email": null,
+        "url": "https://piedmont.ca.gov/services/permits/building/types/solar"
+      },
+      {
+        "name": "Pacific Gas & Electric (PG&E)",
+        "role": "Pacific Gas & Electric (PG&E) (listed on the City's Utilities page under Electricity / Gas)",
+        "phone": "(800) 743-5000",
+        "email": null,
+        "url": "https://www.piedmont.ca.gov/about_piedmont/utilities"
+      },
+      {
+        "name": "Ava Community Energy",
+        "role": "Ava Community Energy (listed on the City's Utilities page under Electricity)",
+        "phone": "(833) 699-3223",
+        "email": null,
+        "url": "https://www.piedmont.ca.gov/about_piedmont/utilities"
+      }
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S1",
+      "S6"
+    ],
+    "notes": null
+  },
+  "last_verified": "2026-11-28",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Solar Building Permit",
+      "url": "https://piedmont.ca.gov/services/permits/building/types/solar",
+      "publisher": "City of Piedmont",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S2",
+      "title": "Apply for a building permit",
+      "url": "https://piedmont.ca.gov/services/permits/building/apply",
+      "publisher": "City of Piedmont",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S3",
+      "title": "Eligibility Checklist for Expedited Solar Photovoltaic Permitting for One- and Two-Family Dwellings",
+      "url": "https://piedmont.ca.gov/UserFiles/Servers/Server_13659739/File/Services/Permits/Building/eligibility-checklist-for-expedited-PV.pdf",
+      "publisher": "City of Piedmont",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S4",
+      "title": "Planning Building Department Fee Schedule, Effective January 1, 2026",
+      "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_13659739/File/Government/Departments/Planning%20Division/2025%20Code%20Updates/Planning%20and%20Building%20Fee%20Schedule%20FY26.pdf",
+      "publisher": "City of Piedmont",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S5",
+      "title": "Permit fees and payments",
+      "url": "https://piedmont.ca.gov/services/permits/fees",
+      "publisher": "City of Piedmont",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S6",
+      "title": "Utilities",
+      "url": "https://www.piedmont.ca.gov/about_piedmont/utilities",
+      "publisher": "City of Piedmont",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S7",
+      "title": "Solar PV Permitting Requirements for Streamlined Review",
+      "url": "https://piedmont.ca.gov/UserFiles/Servers/Server_13659739/File/Services/Permits/Building/solar-PV-permitting-requirements-under10kW.pdf",
+      "publisher": "City of Piedmont",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S8",
+      "title": "Rule 21 Interconnection",
+      "url": "https://www.cpuc.ca.gov/rule21",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S9",
+      "title": "Net Energy Metering and Net Billing: key information",
+      "url": "https://www.cpuc.ca.gov/nem",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S10",
+      "title": "Self-Generation Incentive Program (SGIP)",
+      "url": "https://www.cpuc.ca.gov/sgip",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "S11",
+      "title": "SGIP fact sheet: Residential Solar and Storage Equity",
+      "url": "https://cpuc.ca.gov/-/media/cpuc-website/divisions/energy-division/documents/self-generation-incentive-program/sgip-fact-sheet---residential-solar-and-storage-equity.pdf",
+      "publisher": "California Public Utilities Commission",
+      "type": "cpuc",
+      "accessed_date": "2026-11-28"
+    },
+    {
+      "id": "SGIP_HANDBOOK_2026",
+      "title": "2026 Self-Generation Incentive Program Handbook",
+      "url": "https://www.selfgenca.com/documents/handbook/2026",
+      "publisher": "Self-Generation Incentive Program Program Administrators",
+      "type": "program_administrator",
+      "accessed_date": "2026-08-26"
+    },
+    {
+      "id": "SGIP_METRICS_2026",
+      "title": "SGIP Program Metrics and Incentive Step Tracker",
+      "url": "https://www.selfgenca.com/home/program_metrics/",
+      "publisher": "Self-Generation Incentive Program Program Administrators",
+      "type": "program_administrator",
+      "accessed_date": "2026-08-26"
+    },
+    {
+      "id": "S14",
+      "title": "New permit fees starting January 1 2026",
+      "url": "https://piedmont.ca.gov/news/new_permit_fees_starting_january_1_2026",
+      "publisher": "City of Piedmont",
+      "type": "government",
+      "accessed_date": "2026-11-28"
+    }
+  ]
+}
