@@ -6,9 +6,9 @@
 - `output/colorado-batch-evaluation.json` (2026-11-27) contains **54 Colorado records**, 53 READY and Cañon City LIMITED.
 - Most proposed Colorado cities were researched in older batches but held back for lacking solar-specific evidence, unavailable official fee tables, unresolved electric utility identity, or website access refusals.
 - This draft stages **three research-only JSON candidate files under `docs/research/colorado-candidates-20261129/`**, not active locality records and not published pages:
-  - `co-larimer-loveland-municipal` — 12/15 structured fields supported or explicitly null; 9 official primary URLs.
-  - `co-boulder-louisville-xcel` — 12/15 structured fields supported or explicitly null; 8 official primary URLs.
-  - `co-pueblo-pueblo-black-hills` — 12/15 structured fields supported or explicitly null; 10 official institutional URLs cited by populated fields, plus 2 conflicting fee references preserved only in this research note. **City-only, not Pueblo County.**
+  - `co-larimer-loveland-municipal` — 12/15 populated fields, 8 cited official primary sources after removing an inaccessible reference.
+  - `co-boulder-louisville-xcel` — 12/15 populated fields, 8 cited official primary sources.
+  - `co-pueblo-pueblo-black-hills` — 12/15 populated fields, 9 cited official primary sources; the unavailable visual PDF checklist and old fee comparison remain research leads only. **City-only, not Pueblo County.**
 - The files were moved out of `data/localities/` after CI correctly failed: the distribution-suppression inventory counted all three as active with no recorded readiness evaluation. The active dataset and its hardcoded contractual tests were **not** modified.
 - They have *not* completed the project's required raw capture/quote trace, independent claim audit, record validator, readiness evaluator, generator and release preservation gates.
 
@@ -90,3 +90,10 @@
 - First PR head failed 4 unit tests: 3 distribution-suppression inventory assertions because three unevaluated candidates had been placed directly in `data/localities/`, and 1 orphaned Louisville fee-source entry. No tests or protections were relaxed.
 - Resolution: staged the three JSON files in `docs/research/colorado-candidates-20261129/`; removed their active `data/localities/` copies and unused source entries. Active recorded evaluation remains 478 localities with established suppression semantics until a proper READY promotion.
 - Actual promotion requires reintroducing each candidate into `data/localities/` **together with** an authenticated official-source review, validation report, updated evaluation and generated page under approved gates. A draft research file must never count as publication.
+
+## 2026-11-29 direct official-source recheck
+- Loveland's checklist says **'Stamped Electrical One-Line Diagram'**. The candidate was corrected to restore this exact requirement; the original simplified wording was insufficient. The City also notes 2024 ICC amendments effective July 1, 2026, while the utility checklist cites NEC 2023. Verify which adopted code applies to any particular project before publishing the code edition.
+- Louisville's municipal permit-requirements table explicitly says **Solar PV System = Yes**; inspections are requested through CSS and approved plans must be on site. Its 2–3 week solar plan review is a non-guaranteed city estimate, not a service-level promise or PTO time.
+- Pueblo's SOCOBD current HTML site confirms routing and plan review, but the historical Solar PV Basic Guide PDF could not be rendered to screenshots through the source browser (cache miss). Detailed plan-set descriptions derived solely from that PDF were removed from the staged JSON, leaving only directly accessible current HTML evidence. The current SOCOBD fee page and legacy PRBD calculator conflict on flat solar amounts, so the city fee remains null.
+- The three JSON candidates remain under `docs/research`, **not** `data/localities`. Their presence must not change public route counts, state index, commercial manifest or locked measurement cohorts.
+- A fresh raw capture/hash pipeline and a separate qualified independent content audit **remain outstanding**. No source-backed research should be mislabeled READY before these checks.
