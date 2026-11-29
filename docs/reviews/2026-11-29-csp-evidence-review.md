@@ -1,0 +1,9 @@
+# CSP evidence review — 2026-11-29
+
+Evidence reviewed at 2026-11-29T08:23:24Z against the deployed base 9ed5790fea977a75e7411663e552186910cdeb3e. This is a same-scope internal evidence review, not a new partner approval, a new agreement, or evidence of a qualified lead, tracking receipt, commission or payment.
+
+The original written referral and tracking terms, specific September battery/direct-flow and homeowner confirmations, and three scoped written city batches were rechecked against the currently configured contract and the [prior review](2026-10-30-csp-evidence-review.md). A read-only untracked direct GET and HEAD to the approved host succeeded. Its rendered HTML source includes the quote anchor and existing-solar option. The public city links cover 75 existing cities; the previously documented written batches and current page together cover the exact unchanged 90-city legacy list. Rancho Mirage appears on the current page and was already in scope. No other geography, existing utility exception, category, destination, disclosure, tracking parameter, consent requirement, or commercial field is changed. The October batch authorizes only its eight named cities. The scoped mailbox read found no later received change or cancellation. The unsent trashed draft is excluded; silence is not a new approval.
+
+Keep the existing 30-day review period, distinct from the partner’s 30-day click-to-quote attribution window. Both internal controls expire at 2026-12-29T08:23:24Z, remain fail-closed and require an exact bound review record. The prior verification is preserved. No tracked link, synthetic form submission, or external communication was performed.
+
+Production release is separately gated on the normal approval, 86-route comparison, all tests, build/preservation, SEO, partner health, CI and Release Guardian. This record does not release the change.

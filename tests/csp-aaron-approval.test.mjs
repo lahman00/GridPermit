@@ -31,7 +31,7 @@ test('Aaron written approval binds CSP to new-solar plus existing-solar battery 
   assert.equal(partner.qualification.existing_solar,'ALLOW');
   assert.equal(partner.paths.battery,'https://www.comparesolarprices.net/#quote');
   assert.ok(!partner.categories.includes('BATTERY_NEW_INSTALL'));
-  assert.equal(partner.approval_reference,'csp-operator-review-20261030');
+  assert.equal(partner.approval_reference,'csp-operator-review-20261129');
   assert.equal(approval.reviewed,true);
   for(const source of ['gmail:1a03a05e3fd3f646','gmail:1a0eafa285b84cf3','gmail:1a0ef13f175fb849','gmail:1a0f1bf9041d8bb6','gmail:1a0fdcecf35f78d3'])assert.ok(approval.evidence_reference.includes(source));
   assert.equal(Date.parse(approval.expires_at)-Date.parse(approval.verified_at),30*86400000);
