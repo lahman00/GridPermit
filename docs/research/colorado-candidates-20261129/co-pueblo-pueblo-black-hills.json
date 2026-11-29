@@ -74,87 +74,61 @@
   "required_documents": {
     "value": [
       {
-        "name": "Residential solar project routing and approval from Black Hills Energy",
-        "required_when": "City of Pueblo residential rooftop PV, where Black Hills serves the site",
+        "name": "Solar project routing request and approval through the applicable City of Pueblo / SOCOBD portal",
+        "required_when": "Residential rooftop PV permit within incorporated City limits",
         "source_ids": [
+          "S1",
           "S2",
-          "S4"
+          "S9"
         ]
       },
       {
-        "name": "City Planning/Zoning approval and plot plan",
-        "required_when": "City of Pueblo ground-mounted PV installation",
+        "name": "Applicable City Planning routing approval",
+        "required_when": "Ground-mounted solar installations within City limits",
         "source_ids": [
           "S2"
         ]
       },
       {
-        "name": "Plan review submission before issue of a residential solar PV permit",
-        "required_when": "Residential solar installations",
+        "name": "Solar PV plan package for SOCOBD plan review, using its referenced current Solar PV Basic Guide",
+        "required_when": "Residential solar application before permit issuance; verify plan contents and code edition directly with SOCOBD",
         "source_ids": [
           "S1",
           "S9"
         ]
       },
       {
-        "name": "Site plan with solar modules, equipment locations and service connection",
-        "required_when": "Solar PV plan set, scope dependent",
+        "name": "Black Hills Energy approval for the project address (if served by Black Hills Energy)",
+        "required_when": "Where municipal solar routing requires utility sign-off; verify actual electric account and utility",
         "source_ids": [
-          "S5"
+          "S2",
+          "S6"
         ]
       },
       {
-        "name": "Equipment manufacturer's module, inverter and mounting system specifications",
-        "required_when": "Solar PV plan set, scope dependent",
-        "source_ids": [
-          "S5"
-        ]
-      },
-      {
-        "name": "Electrical one-line diagram with project circuits, disconnection and protection details",
-        "required_when": "Solar PV plan set, scope dependent",
-        "source_ids": [
-          "S5"
-        ]
-      },
-      {
-        "name": "Roof racking attachment calculations or appropriate professional design, as applicable",
-        "required_when": "Roof-mounted PV when required by current plan-review rules",
-        "source_ids": [
-          "S5"
-        ]
-      },
-      {
-        "name": "Structural/foundation plans and soil or pullout verification, where applicable",
-        "required_when": "Ground-mounted PV with engineered foundations",
-        "source_ids": [
-          "S5"
-        ]
-      },
-      {
-        "name": "Homeowner registration and ownership/primary residence qualification",
-        "required_when": "When an owner occupant applies for their own residential project",
+        "name": "Homeowner permit eligibility and evidence of owner occupancy",
+        "required_when": "Owner-occupied residential permit application without a licensed contractor, subject to City code",
         "source_ids": [
           "S4"
         ]
       }
     ],
-    "confidence": 0.82,
+    "confidence": 0.9,
     "source_ids": [
       "S1",
       "S2",
       "S4",
-      "S5",
+      "S6",
       "S9"
     ],
-    "notes": "The Solar PV Basic Guide may predate current adopted 2026 codes; the engineering, equipment and code edition must be confirmed against SOCOBD's current acceptance requirements. Do not treat old NEC section numbers as the current code."
+    "notes": "Public SoCoBD and PRBD HTML pages confirm routing and plan review, but the detailed historic Solar PV Basic Guide PDF could not be visually inspected in this review; do not claim a full component-by-component PV plan checklist until an authorized capture verifies the correct version and current code."
   },
   "inspection_steps": {
     "value": [
       "Use SOCOBD/Pueblo Means Business to open the solar project routing record.",
       "Receive the site-specific utility approval; for City ground-mounted PV obtain the applicable City Planning/Zoning routing as well.",
       "Submit the necessary solar plan set and await SOCOBD's permit issuance after review.",
-      "Keep issued and stamped approved plans at the job site for inspections; confirm required inspection types and sequence with SOCOBD.",
+      "Confirm with SoCoBD which inspections are required for the issued permit and what approved documents must be available at the job site.",
       "For Black Hills customers, complete the separate utility interconnection process, submit final documents and await meter exchange and commissioning before putting the system in operation."
     ],
     "confidence": 0.86,
@@ -164,7 +138,7 @@
       "S5",
       "S7"
     ],
-    "notes": "A city solar permit, an AHJ inspection and electric-utility interconnection authorization are separate."
+    "notes": "The exact required inspection types for this system and the current basic-guide code edition need official confirmation. The City building approval and the utility's authorization to energize are separate."
   },
   "timeline_days": {
     "value": null,
@@ -281,14 +255,6 @@
       "id": "S4",
       "title": "Pueblo Regional Building Department — online homeowners permits",
       "url": "https://www.prbd.com/olpmt.php",
-      "publisher": "Pueblo Regional Building Department / SOCOBD",
-      "type": "government",
-      "accessed_date": "2026-11-29"
-    },
-    {
-      "id": "S5",
-      "title": "Alternative Energy Requirements for Photovoltaic Systems (historical checklist, must verify current code edition)",
-      "url": "https://web.prbd.com/pubs/permitforms/Solarguide.pdf",
       "publisher": "Pueblo Regional Building Department / SOCOBD",
       "type": "government",
       "accessed_date": "2026-11-29"
