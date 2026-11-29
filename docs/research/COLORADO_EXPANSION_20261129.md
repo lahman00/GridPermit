@@ -5,10 +5,11 @@
 ## Baseline
 - `output/colorado-batch-evaluation.json` (2026-11-27) contains **54 Colorado records**, 53 READY and Cañon City LIMITED.
 - Most proposed Colorado cities were researched in older batches but held back for lacking solar-specific evidence, unavailable official fee tables, unresolved electric utility identity, or website access refusals.
-- This draft adds **three candidate JSON locality records**, not published pages:
-  - `co-larimer-loveland-municipal` — 12/15 structured fields supported or explicitly null; 8 official primary URLs.
+- This draft stages **three research-only JSON candidate files under `docs/research/colorado-candidates-20261129/`**, not active locality records and not published pages:
+  - `co-larimer-loveland-municipal` — 12/15 structured fields supported or explicitly null; 9 official primary URLs.
   - `co-boulder-louisville-xcel` — 12/15 structured fields supported or explicitly null; 9 official primary URLs.
-  - `co-pueblo-pueblo-black-hills` — 12/15 structured fields supported or explicitly null; 12 official institutional URLs. **City-only, not Pueblo County.**
+  - `co-pueblo-pueblo-black-hills` — 12/15 structured fields supported or explicitly null; 10 official institutional URLs cited by populated fields, plus 2 conflicting fee references preserved only in this research note. **City-only, not Pueblo County.**
+- The files were moved out of `data/localities/` after CI correctly failed: the distribution-suppression inventory counted all three as active with no recorded readiness evaluation. The active dataset and its hardcoded contractual tests were **not** modified.
 - They have *not* completed the project's required raw capture/quote trace, independent claim audit, record validator, readiness evaluator, generator and release preservation gates.
 
 ## What is actually documented
@@ -84,3 +85,8 @@
 - Louisville: added the official City solar permit requirement table, verified Building Safety's contact from the City page, and removed an unverified Xcel program email. The 2–3 week solar review figure is an *estimate*, not a guaranteed business-day/PTO duration.
 - Pueblo: added a city-only candidate with 2026 City versus Pueblo County jurisdiction separation and explicit conflicting PV fee evidence; no fee value or PTO duration asserted.
 - All three remain **research-only**. The Mac was offline during this work; official raw capture hashes, fresh evaluator, independent reviewer, full CI and actual production release verification still required.
+
+## CI diagnostics and safe containment (2026-11-29)
+- First PR head failed 4 unit tests: 3 distribution-suppression inventory assertions because three unevaluated candidates had been placed directly in `data/localities/`, and 1 orphaned Louisville fee-source entry. No tests or protections were relaxed.
+- Resolution: staged the three JSON files in `docs/research/colorado-candidates-20261129/`; removed their active `data/localities/` copies and unused source entries. Active recorded evaluation remains 478 localities with established suppression semantics until a proper READY promotion.
+- Actual promotion requires reintroducing each candidate into `data/localities/` **together with** an authenticated official-source review, validation report, updated evaluation and generated page under approved gates. A draft research file must never count as publication.
