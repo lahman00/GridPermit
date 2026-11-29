@@ -1,0 +1,353 @@
+{
+  "record_id": "co-pueblo-pueblo-black-hills",
+  "schema_version": "1.4.0",
+  "state": "CO",
+  "utility": {
+    "value": "Black Hills Energy (if it supplies the project address)",
+    "confidence": 0.85,
+    "source_ids": [
+      "S2",
+      "S6"
+    ],
+    "notes": "SOCOBD's City of Pueblo residential solar routing names Black Hills Energy. This is for projects inside the incorporated City and is not a claim about every Pueblo County address."
+  },
+  "generation_supplier": {
+    "value": {
+      "name": "Black Hills Energy – Colorado Electric (for active Black Hills customers)",
+      "type": "utility",
+      "notes": "Black Hills administers the solar program for its Southern Colorado electric customers; confirm the actual billing utility and interconnection requirements for the address."
+    },
+    "confidence": 0.7,
+    "source_ids": [
+      "S6"
+    ]
+  },
+  "city": {
+    "value": "Pueblo",
+    "confidence": 1,
+    "source_ids": [
+      "S3"
+    ]
+  },
+  "county": {
+    "value": "Pueblo County",
+    "confidence": 0.9,
+    "source_ids": [
+      "S3",
+      "S12"
+    ],
+    "notes": "The City of Pueblo is inside Pueblo County, but city and unincorporated county building-permit authorities are not the same in 2026."
+  },
+  "permit_authority": {
+    "value": "Southern Colorado Building Department (SOCOBD) for incorporated City of Pueblo",
+    "confidence": 0.95,
+    "source_ids": [
+      "S1",
+      "S3"
+    ],
+    "notes": "Pueblo County's separate Building Division handles unincorporated areas beginning January 2026. Do not route a City address to the county portal."
+  },
+  "permit_url": {
+    "value": "https://socobd.com/permits.php",
+    "confidence": 0.95,
+    "source_ids": [
+      "S1",
+      "S2"
+    ],
+    "notes": "Use the applicable Pueblo Means Business/SoCoBD solar project routing and plan-review path; confirm the appropriate residential or commercial application."
+  },
+  "interconnection_url": {
+    "value": "https://www.blackhillsenergy.com/services/electric-services/solar-program/colorado-solar-program",
+    "confidence": 0.95,
+    "source_ids": [
+      "S6",
+      "S7"
+    ],
+    "notes": "Black Hills interconnection applies only if the applicant's electric account is served by Black Hills; the City permit is a separate process."
+  },
+  "battery_programs": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "No current battery-specific incentive was verified from the program sources; battery design may add electrical and fire code requirements."
+  },
+  "required_documents": {
+    "value": [
+      {
+        "name": "Residential solar project routing and approval from Black Hills Energy",
+        "required_when": "City of Pueblo residential rooftop PV, where Black Hills serves the site",
+        "source_ids": [
+          "S2",
+          "S4"
+        ]
+      },
+      {
+        "name": "City Planning/Zoning approval and plot plan",
+        "required_when": "City of Pueblo ground-mounted PV installation",
+        "source_ids": [
+          "S2"
+        ]
+      },
+      {
+        "name": "Plan review submission before issue of a residential solar PV permit",
+        "required_when": "Residential solar installations",
+        "source_ids": [
+          "S1",
+          "S9"
+        ]
+      },
+      {
+        "name": "Site plan with solar modules, equipment locations and service connection",
+        "required_when": "Solar PV plan set, scope dependent",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "name": "Equipment manufacturer's module, inverter and mounting system specifications",
+        "required_when": "Solar PV plan set, scope dependent",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "name": "Electrical one-line diagram with project circuits, disconnection and protection details",
+        "required_when": "Solar PV plan set, scope dependent",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "name": "Roof racking attachment calculations or appropriate professional design, as applicable",
+        "required_when": "Roof-mounted PV when required by current plan-review rules",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "name": "Structural/foundation plans and soil or pullout verification, where applicable",
+        "required_when": "Ground-mounted PV with engineered foundations",
+        "source_ids": [
+          "S5"
+        ]
+      },
+      {
+        "name": "Homeowner registration and ownership/primary residence qualification",
+        "required_when": "When an owner occupant applies for their own residential project",
+        "source_ids": [
+          "S4"
+        ]
+      }
+    ],
+    "confidence": 0.82,
+    "source_ids": [
+      "S1",
+      "S2",
+      "S4",
+      "S5",
+      "S9"
+    ],
+    "notes": "The Solar PV Basic Guide may predate current adopted 2026 codes; the engineering, equipment and code edition must be confirmed against SOCOBD's current acceptance requirements. Do not treat old NEC section numbers as the current code."
+  },
+  "inspection_steps": {
+    "value": [
+      "Use SOCOBD/Pueblo Means Business to open the solar project routing record.",
+      "Receive the site-specific utility approval; for City ground-mounted PV obtain the applicable City Planning/Zoning routing as well.",
+      "Submit the necessary solar plan set and await SOCOBD's permit issuance after review.",
+      "Keep issued and stamped approved plans at the job site for inspections; confirm required inspection types and sequence with SOCOBD.",
+      "For Black Hills customers, complete the separate utility interconnection process, submit final documents and await meter exchange and commissioning before putting the system in operation."
+    ],
+    "confidence": 0.86,
+    "source_ids": [
+      "S1",
+      "S2",
+      "S5",
+      "S7"
+    ],
+    "notes": "A city solar permit, an AHJ inspection and electric-utility interconnection authorization are separate."
+  },
+  "timeline_days": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "City routing flow charts are not a reliable solar-permit processing or PTO duration. No defensible city PV duration found."
+  },
+  "eligibility_constraints": {
+    "value": {
+      "property_types": [
+        "residential",
+        "commercial"
+      ],
+      "system_size_kw_ac_max": null,
+      "system_size_kw_dc_max": null,
+      "thermal_capacity_kw_max": null,
+      "program_or_pathway": "City of Pueblo SOCOBD solar permit plus applicable utility approval",
+      "other_conditions": [
+        "Residential PV requires solar project routing and plan review before permit issuance.",
+        "City of Pueblo rooftop solar routing names Black Hills; ground-mount adds City Planning/Zoning, but verify the actual utility account.",
+        "Homeowner permits are limited to owner-occupied primary residences under SOCOBD's homeowner-portal guidance; rental projects require a licensed contractor.",
+        "Commercial systems below 2 MW use commercial plan submittal; utility-scale projects over 2 MW require a pre-submittal meeting under the permitting department's guidance.",
+        "Black Hills Energy solar program requires an eligible active customer account at the property and separate interconnection approval before installation.",
+        "City and unincorporated Pueblo County now have different permitting authorities; do not apply county-only solar permit processes to city properties."
+      ]
+    },
+    "confidence": 0.9,
+    "source_ids": [
+      "S1",
+      "S2",
+      "S4",
+      "S6",
+      "S12"
+    ]
+  },
+  "permit_fees": {
+    "value": null,
+    "confidence": 0,
+    "source_ids": [],
+    "notes": "Official SOCOBD plan review page states $319.00 residential rooftop solar fee plus $31.90 plan review; PRBD legacy fee calculator lists $319.73 for New Solar Install. 2026 fee schedules changed August 1. Since values conflict and differ in component scope, DO NOT present a single current solar permit total. Ask SOCOBD for a written current project quotation. Utility interconnection fees are separate."
+  },
+  "rebates": {
+    "value": [
+      {
+        "name": "Colorado residential renewable energy property-tax exemption (statewide and conditional)",
+        "administrator": "Colorado Division of Property Taxation",
+        "description": "An exemption may apply to qualifying independently owned residential renewable electric generation facilities. No Pueblo cash incentive is implied.",
+        "value_usd_flat": null,
+        "value_usd_per_kwh": null,
+        "value_usd_per_watt": null,
+        "eligibility": "Check state ownership, property and energy-use criteria; this is not a guarantee of tax treatment for a specific site.",
+        "url": "https://dpt.colorado.gov/renewable-energy",
+        "effective_from": null,
+        "expires_on": null,
+        "status": "active"
+      }
+    ],
+    "confidence": 0.85,
+    "source_ids": [
+      "S10"
+    ]
+  },
+  "official_contacts": {
+    "value": [
+      {
+        "name": null,
+        "role": "Southern Colorado Building Department — Pueblo City permits",
+        "phone": "719-543-0002",
+        "email": "permits@socobd.com",
+        "url": "https://socobd.com/"
+      },
+      {
+        "name": null,
+        "role": "Black Hills Energy Colorado solar interconnection",
+        "phone": "719-546-6463",
+        "email": "bhesolar@blackhillscorp.com",
+        "url": "https://blackhillsenergy.com/services/electric-services/compliance"
+      }
+    ],
+    "confidence": 0.9,
+    "source_ids": [
+      "S3",
+      "S7"
+    ],
+    "notes": "Check current administrative name/phone on official portals before contacting; historical prbd.com pages still exist."
+  },
+  "last_verified": "2026-11-29",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Southern Colorado Building Department — permits and solar plan review",
+      "url": "https://socobd.com/permits.php",
+      "publisher": "Southern Colorado Building Department",
+      "type": "government",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S2",
+      "title": "Solar Project Routing (City of Pueblo vs county)",
+      "url": "https://www.prbd.com/solarrouting.php",
+      "publisher": "Pueblo Regional Building Department / SOCOBD",
+      "type": "government",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S3",
+      "title": "City of Pueblo — Building Permits",
+      "url": "https://www.pueblo.us/463/Building-Permits",
+      "publisher": "City of Pueblo",
+      "type": "government",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S4",
+      "title": "Pueblo Regional Building Department — online homeowners permits",
+      "url": "https://www.prbd.com/olpmt.php",
+      "publisher": "Pueblo Regional Building Department / SOCOBD",
+      "type": "government",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S5",
+      "title": "Alternative Energy Requirements for Photovoltaic Systems (historical checklist, must verify current code edition)",
+      "url": "https://web.prbd.com/pubs/permitforms/Solarguide.pdf",
+      "publisher": "Pueblo Regional Building Department / SOCOBD",
+      "type": "government",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S6",
+      "title": "Colorado Solar Program",
+      "url": "https://www.blackhillsenergy.com/services/electric-services/solar-program/colorado-solar-program",
+      "publisher": "Black Hills Energy",
+      "type": "utility",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S7",
+      "title": "Black Hills interconnection compliance and process",
+      "url": "https://blackhillsenergy.com/services/electric-services/compliance",
+      "publisher": "Black Hills Energy",
+      "type": "utility",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S8",
+      "title": "SOCOBD plan review current solar fees and code",
+      "url": "https://www.socobd.com/plan-review.php",
+      "publisher": "Southern Colorado Building Department",
+      "type": "government",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S9",
+      "title": "SOCOBD Residential Solar plan review",
+      "url": "https://www.prbd.com/resplanrev.php",
+      "publisher": "Pueblo Regional Building Department / SOCOBD",
+      "type": "government",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S10",
+      "title": "Renewable energy property-tax assessment",
+      "url": "https://dpt.colorado.gov/renewable-energy",
+      "publisher": "Colorado Division of Property Taxation",
+      "type": "government",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S11",
+      "title": "PRBD legacy fee calculator (disagrees with newer SOCOBD table)",
+      "url": "https://prbd.com/feecalc.php",
+      "publisher": "Pueblo Regional Building Department / SOCOBD",
+      "type": "government",
+      "accessed_date": "2026-11-29"
+    },
+    {
+      "id": "S12",
+      "title": "Pueblo County Building Division — unincorporated areas now independent",
+      "url": "https://pueblopermits.com/",
+      "publisher": "Pueblo County",
+      "type": "government",
+      "accessed_date": "2026-11-29"
+    }
+  ]
+}
