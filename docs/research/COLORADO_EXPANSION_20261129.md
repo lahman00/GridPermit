@@ -7,7 +7,7 @@
 - Most proposed Colorado cities were researched in older batches but held back for lacking solar-specific evidence, unavailable official fee tables, unresolved electric utility identity, or website access refusals.
 - This draft stages **three research-only JSON candidate files under `docs/research/colorado-candidates-20261129/`**, not active locality records and not published pages:
   - `co-larimer-loveland-municipal` — 12/15 structured fields supported or explicitly null; 9 official primary URLs.
-  - `co-boulder-louisville-xcel` — 12/15 structured fields supported or explicitly null; 9 official primary URLs.
+  - `co-boulder-louisville-xcel` — 12/15 structured fields supported or explicitly null; 8 official primary URLs.
   - `co-pueblo-pueblo-black-hills` — 12/15 structured fields supported or explicitly null; 10 official institutional URLs cited by populated fields, plus 2 conflicting fee references preserved only in this research note. **City-only, not Pueblo County.**
 - The files were moved out of `data/localities/` after CI correctly failed: the distribution-suppression inventory counted all three as active with no recorded readiness evaluation. The active dataset and its hardcoded contractual tests were **not** modified.
 - They have *not* completed the project's required raw capture/quote trace, independent claim audit, record validator, readiness evaluator, generator and release preservation gates.
