@@ -92,10 +92,14 @@ const websiteSchema = {
             <svg class="gp-isometric-scene" viewBox="0 70 400 285" role="presentation">
               <defs>
                 <linearGradient id="gp-scene-ground" x1="0" y1="0" x2="1" y2="1"><stop stop-color="var(--scene-top)"/><stop offset="1" stop-color="var(--scene-front)"/></linearGradient>
-                <linearGradient id="gp-scene-panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#658896"/><stop offset="1" stop-color="#273e4a"/></linearGradient>
+                <linearGradient id="gp-scene-wall" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffcdf"/><stop offset="1" stop-color="#c5d6b6"/></linearGradient>
+                <linearGradient id="gp-scene-panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9ad8df"/><stop offset=".35" stop-color="#3c7489"/><stop offset="1" stop-color="#173948"/></linearGradient>
                 <clipPath id="gp-scene-ground-clip"><path d="M30 201 220 98 377 187 188 294Z"/></clipPath>
               </defs>
-              <ellipse cx="207" cy="335" rx="143" ry="20" fill="var(--scene-shadow)" opacity=".12"/>
+              <ellipse cx="207" cy="331" rx="143" ry="20" fill="#020f15" opacity=".28"/>
+              <ellipse cx="207" cy="331" rx="110" ry="11" fill="#020f15" opacity=".24"/>
+              <path d="m30 231 158 110 189-108v-16L188 325 30 231Z" fill="#123b39"/>
+              <path d="m30 231 158 94 189-108" fill="none" stroke="#75bdb2" stroke-width="1.5"/>
               <!-- A solid raised plot, rather than a flat graph. -->
               <path d="m30 213 158 93 189-107v18L188 325 30 231Z" fill="var(--scene-side)"/>
               <path d="m30 201 158 93v24L30 225Z" fill="var(--scene-front)" stroke="var(--scene-edge)"/>
@@ -112,7 +116,7 @@ const websiteSchema = {
               <path class="gp-route-line" d="M140 209 182 233Q191 238 200 233L282 185" fill="none" stroke-width="9" stroke-linejoin="round"/>
               <!-- A solar-roof house: independent geometry, no models or textures. -->
               <path d="m90 188 54 31 65-37-54-31Z" fill="var(--scene-shadow)" opacity=".12"/>
-              <path d="m96 136 48 28v50l-48-28Z" fill="var(--scene-front)" stroke="var(--scene-edge)"/>
+              <path d="m96 136 48 28v50l-48-28Z" fill="url(#gp-scene-wall)" stroke="var(--scene-edge)"/>
               <path d="m144 164 56-32v50l-56 32Z" fill="var(--scene-right)" stroke="var(--scene-edge)"/>
               <path d="m90 132 54 31 61-35-54-31Z" fill="var(--scene-roof)"/>
               <path d="m90 132 54 31v6l-54-31Zm54 31 61-35v6l-61 35Z" fill="#1d2d31"/>
@@ -127,6 +131,8 @@ const websiteSchema = {
               <path d="m99 186 45 26 52-30" fill="none" stroke="var(--scene-edge)"/>
               <!-- A utility connection pedestal, with a physical top and sides. -->
               <path d="m252 190 31 18 32-19-31-17Z" fill="var(--scene-shadow)" opacity=".12"/>
+              <path d="m249 186 34 20 34-20v7l-34 20-34-20Z" fill="#244f49"/>
+              <path d="m249 186 34 20 34-20-34-19Z" fill="#b7d9c4" stroke="#e4f5d8"/>
               <path d="m263 132 20 12v48l-20-12Z" fill="var(--scene-front)" stroke="var(--scene-edge)"/>
               <path d="m283 144 20-12v48l-20 12Z" fill="var(--scene-right)" stroke="var(--scene-edge)"/>
               <path d="m263 132 20-12 20 12-20 12Z" fill="var(--scene-top)" stroke="var(--scene-edge)"/>
@@ -135,6 +141,9 @@ const websiteSchema = {
               <path d="M283 121V104" fill="none" stroke="var(--scene-edge)" stroke-width="3"/>
               <circle cx="283" cy="98" r="11" fill="var(--gp-accent)"/>
               <path d="m278 98 4 4 6-8" fill="none" stroke="var(--gp-accent-ink)" stroke-width="2.5"/>
+              <!-- Raised service platform and canopy: decorative geometry only. -->
+              <path d="m101 137 43 25 55-31" fill="none" stroke="#d9f6ef" stroke-width="1.4"/>
+              <path d="m105 149 30 17" stroke="#fff8da" stroke-width="2" opacity=".75"/>
               <!-- Inspection marker and two small landscape elements. -->
               <ellipse cx="221" cy="226" rx="12" ry="7" fill="var(--scene-shadow)" opacity=".15"/>
               <path d="M221 222v-22" stroke="var(--gp-accent)" stroke-width="3"/>
