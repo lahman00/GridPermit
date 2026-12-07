@@ -17,16 +17,20 @@ const name=state==='CA'?'California':'Colorado';
     <div class="map-plate-label" aria-hidden="true"><span>THE LOCAL ATLAS</span><strong>{state}</strong></div>
     <svg viewBox="0 0 600 600" aria-hidden="true">
      <defs>
-      <linearGradient id={`land-${state}`} x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e2e8cf"/><stop offset=".42" stop-color="#a8c6aa"/><stop offset="1" stop-color="#568f84"/></linearGradient>
-      <linearGradient id={`edge-${state}`} x1="0" y1="0" x2="0" y2="1"><stop stop-color="#477d72"/><stop offset="1" stop-color="#173b39"/></linearGradient>
+      <linearGradient id={`land-${state}`} x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2c5"/><stop offset=".38" stop-color="#c5ddb4"/><stop offset=".75" stop-color="#75b4a3"/><stop offset="1" stop-color="#367a78"/></linearGradient>
+      <linearGradient id={`edge-${state}`} x1="0" y1="0" x2="0" y2="1"><stop stop-color="#75b4a3"/><stop offset=".4" stop-color="#2c6965"/><stop offset="1" stop-color="#0c3038"/></linearGradient>
       <clipPath id={`land-clip-${state}`}><path d={geography[state].path}/></clipPath>
      </defs>
-     <ellipse cx="306" cy="500" rx="205" ry="39" fill="#020f15" opacity=".3"/>
+     <ellipse cx="306" cy="506" rx="205" ry="32" fill="#020f15" opacity=".30"/><ellipse cx="306" cy="504" rx="160" ry="18" fill="#020f15" opacity=".24"/>
      <g transform="matrix(.90 .18 -.18 .75 84 20)">
-      <path d={geography[state].path} transform="translate(0 15)" fill="#092b2c" stroke="#123e3a" stroke-width="3"/>
-      <path d={geography[state].path} transform="translate(0 10)" fill={`url(#edge-${state})`} stroke="#619386" stroke-width="1"/>
-      <path d={geography[state].path} transform="translate(0 6)" fill="#477f71" stroke="#699b86" stroke-width="1"/>
-      <path d={geography[state].path} fill={`url(#land-${state})`} stroke="#e2f6d7" stroke-width="2"/>
+      <path d={geography[state].path} transform="translate(0 32)" fill="#092b2c" stroke="#123e3a" stroke-width="3"/>
+      <path d={geography[state].path} transform="translate(0 24)" fill={`url(#edge-${state})`} stroke="#619386" stroke-width="1"/>
+      <path d={geography[state].path} transform="translate(0 12)" fill={`url(#edge-${state})`} stroke="#8bc2ad" stroke-width="1"/>
+      <path d={geography[state].path} fill={`url(#land-${state})`} stroke="#f2f7d8" stroke-width="2.5"/>
+      <g clip-path={`url(#land-clip-${state})`} aria-hidden="true">
+       <path d="M-60 80 660 260 660 310-60 130Z" fill="#fff9d5" opacity=".14"/>
+       <path d="M-60 155 660 335 660 345-60 165Z" fill="#fff9d5" opacity=".12"/>
+      </g>
       <g clip-path={`url(#land-clip-${state})`} fill="none" stroke="#e8f6d8" stroke-width="1" opacity=".23">
        {[0,1,2,3,4,5,6,7,8].map(i=><path d={`M-60 ${100+i*48} C160 ${-70+i*48} 220 ${330+i*32} 660 ${100+i*48}`}/>)}
       </g>

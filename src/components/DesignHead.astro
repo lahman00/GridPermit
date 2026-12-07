@@ -1,6 +1,10 @@
 ---
 import '../styles/global.css';
+import refinementUrl from '../styles/sitewide-refinement.css?url';
+// Keep every city guide visually unchanged while the measurement window is open.
+const enableRefinement = !Astro.url.pathname.endsWith('/solar-permit-guide/');
 ---
+{enableRefinement && <link rel="stylesheet" href={refinementUrl} />}
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#f7f6f2" />
 <script is:inline>
