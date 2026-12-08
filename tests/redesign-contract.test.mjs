@@ -17,9 +17,10 @@ const inlineScripts=source=>Array.from(source.matchAll(/<script is:inline(?:\s[^
 
 function analyticsHarness(hostname){
  const appended=[];
- const window={location:{hostname}};
+ const location=new URL('https://'+hostname+'/');
+ const window={location};
  const document={head:{append:element=>appended.push(element)},createElement:tag=>({tagName:tag})};
- vm.runInNewContext(inlineScripts(analytics)[0],{window,document,Date});
+ vm.runInNewContext(inlineScripts(analytics)[0],{window,document,Date,URL,location,sessionStorage:{getItem:()=>null}});
  return {window,appended};
 }
 
@@ -60,7 +61,7 @@ function previewHarness(hostname){
   append(note){notes.push(note);}
  }
  const document={documentElement:{dataset:{}},querySelectorAll:()=>[],addEventListener:(type,handler,capture)=>listeners.push({type,handler,capture}),createElement:()=>({dataset:{},setAttribute(){}})};
- vm.runInNewContext(inlineScripts(head).at(-1),{location:{hostname},document,Element,HTMLFormElement});
+ vm.runInNewContext(inlineScripts(head).at(-1),{location:new URL('https://'+hostname+'/'),URL,sessionStorage:{getItem:()=>null},document,Element,HTMLFormElement});
  return {document,listeners,notes,Element,HTMLFormElement};
 }
 

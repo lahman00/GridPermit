@@ -14,17 +14,64 @@
 
 <!-- Google tag (gtag.js) -->
 <script is:inline>
-  // Preview visits must not pollute the production measurement stream.
-  if (window.location.hostname === 'mygridpermit.com' || window.location.hostname === 'www.mygridpermit.com') {
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function gtag() { window.dataLayer.push(arguments); };
-    window.gtag('js', new Date());
-    window.gtag('config', 'G-PGX9SJ9QLG');
-    const tag = document.createElement('script');
-    tag.async = true;
-    tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-PGX9SJ9QLG';
-    document.head.append(tag);
-  }
+  (() => {
+    // Explicit, tab-scoped QA opt-out. Normal visits retain the existing GA4 path.
+    const requested = new URL(location.href).searchParams.get('gp_qa');
+    let qa = requested === '1';
+    try {
+      if (requested === '1') sessionStorage.setItem('gridpermit-analytics-qa', '1');
+      else if (requested === '0') sessionStorage.removeItem('gridpermit-analytics-qa');
+      else qa = sessionStorage.getItem('gridpermit-analytics-qa') === '1';
+    } catch { /* The URL remains authoritative when storage is unavailable. */ }
+    window.__gridpermitAnalyticsQA = qa;
+    if (qa) {
+      window['ga-disable-G-PGX9SJ9QLG'] = true;
+      window.gtag = function () {};
+      document.documentElement.dataset.analyticsQa = 'active';
+      // Preserve QA on internal links, including new tabs and storage-blocked browsers.
+      const markLink = (link) => {
+        if (!(link instanceof HTMLAnchorElement) || !link.hasAttribute('href')) return;
+        const url = new URL(link.href, location.href);
+        if (url.origin !== location.origin || !/^https?:$/.test(url.protocol)) return;
+        if (/^\/(?:api|go|telemetry)(?:\/|$)/.test(url.pathname)) return;
+        url.searchParams.set('gp_qa', '1');
+        link.href = url.href;
+      };
+      for (const type of ['click', 'auxclick', 'contextmenu']) {
+        document.addEventListener(type, (event) => {
+          if (event.target instanceof Element) markLink(event.target.closest('a[href]'));
+        }, true);
+      }
+      document.addEventListener('submit', (event) => {
+        const form = event.target;
+        if (!(form instanceof HTMLFormElement) || form.method.toLowerCase() !== 'get') return;
+        if (new URL(form.action, location.href).origin !== location.origin) return;
+        let field = form.querySelector('input[name="gp_qa"]');
+        if (!field) { field = document.createElement('input'); field.type = 'hidden'; field.name = 'gp_qa'; form.append(field); }
+        field.value = '1';
+      }, true);
+      document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('a[href]').forEach(markLink);
+        const badge = document.createElement('div');
+        badge.dataset.analyticsQaNotice = '';
+        badge.setAttribute('role', 'status');
+        badge.textContent = 'Test mode: analytics off';
+        badge.style.cssText = 'position:fixed;bottom:12px;left:12px;z-index:2147483647;padding:8px 12px;border-radius:8px;background:#173e32;color:#fff;font:12px/1.4 system-ui;pointer-events:none';
+        document.body.append(badge);
+      }, { once: true });
+    }
+    // Preview and QA visits must never load the production measurement tag.
+    if (!qa && (location.hostname === 'mygridpermit.com' || location.hostname === 'www.mygridpermit.com')) {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function gtag() { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', 'G-PGX9SJ9QLG');
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-PGX9SJ9QLG';
+      document.head.append(tag);
+    }
+  })();
 </script>
 
 <!-- Every page preloads its Google Fonts stylesheet (rel="preload") instead

@@ -20,7 +20,10 @@ const enableRefinement = !Astro.url.pathname.endsWith('/solar-permit-guide/');
   // A preview is for design review, not real partner traffic or intake submissions.
   (() => {
     const production = location.hostname === 'mygridpermit.com' || location.hostname === 'www.mygridpermit.com';
-    if (production) return;
+    const requestedQa = new URL(location.href).searchParams.get('gp_qa');
+    let qa = requestedQa === '1';
+    try { if (requestedQa !== '1' && requestedQa !== '0') qa = sessionStorage.getItem('gridpermit-analytics-qa') === '1'; } catch {}
+    if (production && !qa) return;
     document.documentElement.dataset.previewSafety = 'active';
     const explain = (root) => {
       if (!root) return;
@@ -34,7 +37,7 @@ const enableRefinement = !Astro.url.pathname.endsWith('/solar-permit-guide/');
       }
       note.textContent = 'Design preview only. Partner navigation and form submissions are disabled.';
     };
-    const partnerActions = '[data-compare-solar-cta], [data-partner-action], .installer-cta-btn, .btn-green-action-link, [data-track-click="external_partner_clicked"]';
+    const partnerActions = '[data-compare-solar-cta], [data-partner-action], .installer-cta-btn, .btn-green-action-link, [data-track-click="external_partner_clicked"]' + (qa ? ', a[href*="whop.com"], a[href^="/go/"], a[href*="mygridpermit.com/go/"], [data-track-click="organizer_checkout_clicked"]' : '');
     const stopPartnerNavigation = (event) => {
       const target = event.target instanceof Element ? event.target.closest(partnerActions) : null;
       if (!target) return;
