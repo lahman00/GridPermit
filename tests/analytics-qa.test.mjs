@@ -1,0 +1,17 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import {trackEvent} from '../src/lib/analytics-events.ts';
+const source=readFileSync(new URL('../src/components/Analytics.astro',import.meta.url),'utf8').match(/<script is:inline>([\s\S]*?)<\/script>/)[1];
+function boot(url,stored=null,blocked=false){
+ const storage=new Map(stored===null?[]:[['gridpermit-analytics-qa',stored]]),scripts=[],listeners=[];
+ const document={documentElement:{dataset:{}},head:{append:s=>scripts.push(s)},createElement:()=>({}),addEventListener:(...a)=>listeners.push(a)};
+ const context={URL,location:new URL(url),document,sessionStorage:{getItem:k=>{if(blocked)throw Error('blocked');return storage.get(k)},setItem:(k,v)=>{if(blocked)throw Error('blocked');storage.set(k,v)},removeItem:k=>{if(blocked)throw Error('blocked');storage.delete(k)}}};context.window=context;vm.runInNewContext(source,context);return {context,scripts,storage,listeners};
+}
+test('QA never loads GA or queues pageview config, and persists only in session storage',()=>{const {context:c,scripts,storage}=boot('https://mygridpermit.com/?gp_qa=1');assert.equal(c.__gridpermitAnalyticsQA,true);assert.equal(c['ga-disable-G-PGX9SJ9QLG'],true);assert.equal(c.document.documentElement.dataset.analyticsQa,'active');assert.equal(scripts.length,0);assert.equal(c.dataLayer,undefined);c.gtag('event','organizer_checkout_clicked');assert.equal(c.dataLayer,undefined);assert.equal(storage.get('gridpermit-analytics-qa'),'1')});
+test('QA stays active on internal navigation without a query flag',()=>{assert.equal(boot('https://mygridpermit.com/colorado/','1').context.__gridpermitAnalyticsQA,true)});
+test('URL QA still suppresses analytics when browser storage is blocked',()=>{const r=boot('https://mygridpermit.com/?gp_qa=1',null,true);assert.equal(r.context.__gridpermitAnalyticsQA,true);assert.equal(r.scripts.length,0)});
+test('ordinary production visit preserves the exact existing measurement id and initialization',()=>{const {context:c,scripts,storage}=boot('https://mygridpermit.com/');assert.equal(c.__gridpermitAnalyticsQA,false);assert.equal(scripts.length,1);assert.equal(scripts[0].src,'https://www.googletagmanager.com/gtag/js?id=G-PGX9SJ9QLG');assert.equal(c.dataLayer[0][0],'js');assert.equal(c.dataLayer[1][0],'config');assert.equal(c.dataLayer[1][1],'G-PGX9SJ9QLG');assert.equal(storage.size,0);assert.equal(c.document.documentElement.dataset.analyticsQa,undefined)});
+test('explicit exit clears the tab flag, invalid QA values do not activate it, previews remain unmeasured',()=>{let r=boot('https://mygridpermit.com/?gp_qa=0','1');assert.equal(r.context.__gridpermitAnalyticsQA,false);assert.equal(r.storage.size,0);assert.equal(r.scripts.length,1);assert.equal(boot('https://mygridpermit.com/?gp_qa=yes').context.__gridpermitAnalyticsQA,false);assert.equal(boot('http://127.0.0.1/').scripts.length,0)});
+test('event helper suppresses QA events even if a caller replaces gtag',()=>{const previous=globalThis.window;let calls=[];try{globalThis.window={__gridpermitAnalyticsQA:true,gtag:(...a)=>calls.push(a)};trackEvent('search_used');assert.equal(calls.length,0);globalThis.window.__gridpermitAnalyticsQA=false;trackEvent('search_used');assert.equal(calls.length,1)}finally{if(previous===undefined)delete globalThis.window;else globalThis.window=previous}});

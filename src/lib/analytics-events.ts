@@ -81,6 +81,7 @@ function isSafeFirstLeadPageLocation(value: string): boolean {
 declare global {
 	interface Window {
 		gtag?: (...args: unknown[]) => void;
+		__gridpermitAnalyticsQA?: boolean;
 	}
 }
 
@@ -125,7 +126,7 @@ export function bridgeAnalyticsEvent(detail: unknown): { name: AnalyticsEventNam
 
 export function trackEvent(name: AnalyticsEventName, params: AnalyticsEventParams = {}): void {
 	if (!isKnownAnalyticsEvent(name)) return;
-	if (typeof window === "undefined" || typeof window.gtag !== "function") return;
+	if (typeof window === "undefined" || window.__gridpermitAnalyticsQA === true || typeof window.gtag !== "function") return;
 
 	window.gtag("event", name, sanitizeAnalyticsParams(params));
 }
